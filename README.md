@@ -1,35 +1,71 @@
 # Cosplay Skills
 
-一套供 Codex 使用的虚拟企业角色技能：28 个独立职业角色，以及用于创建自定义角色的 `$cosplay`。技能内容默认是英文，也提供中文版。
+A collection of 28 independent professional skills and one role studio for a virtual company. The default skills are in English; a Chinese edition is available.
 
-## 安装
+## Install
 
-在终端运行以下命令，**默认全局安装英文版**：
+Install all English skills globally for Codex:
 
 ```sh
 npx skills add wuyanxin/cosplay-skills --skill '*' -g -a codex -y
 ```
 
-如需中文版，改用这条命令：
+The skills are installed in `~/.agents/skills`. Start a new Codex session after installation.
+
+## 安装中文版
+
+如需中文技能，运行以下命令全局安装；同名英文技能会被替换：
 
 ```sh
 npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -g -a codex -y
 ```
 
-两条命令选一条执行。全局技能安装在 `~/.agents/skills`；切换语言时，重新运行对应命令即可。安装后新开一个 Codex 会话使用。
+查看[中文版 README](locales/zh-CN/README.md)，了解中文角色说明和示例。
 
-## 使用案例
+## Examples
 
-在 Codex 对话中输入技能名和任务，例如：
+In Codex, invoke a skill with `$` followed by its name:
 
 ```text
-$cos-designer 设计一个移动端结账流程，列出页面结构、交互状态和可访问性检查。
+$cos-designer Design a mobile checkout flow with states and accessibility checks.
 
-$cos-coder 修复这个项目中表单重复提交的问题，完成实现并运行相关测试。
+$cos-coder Fix duplicate form submissions in this repository and run the relevant tests.
 
-$cosplay 我经营一家独立咖啡店，想创建库存与损耗分析角色。请通过多轮对话帮我完成角色设定。
+$cosplay Help me define a coffee-shop inventory and waste role through conversation.
 
-$cosplay 为一个五人 B2B 软件团队安排从需求调研到上线的角色分工与交接。
+$cosplay Staff a five-person B2B software team from discovery through launch.
 ```
 
-查看[全部内置角色](locales/zh-CN/skills/cosplay/references/role-catalog.md)和[虚拟企业协作流程](locales/zh-CN/skills/cosplay/references/enterprise-workflows.md)。
+## Built-in roles
+
+| Skill | Use it for |
+| --- | --- |
+| [`$cosplay`](skills/cosplay/SKILL.md) | Define custom domain roles through conversation and organize cross-role work. |
+| [`$cos-ceo`](skills/cos-ceo/SKILL.md) | Company direction, priorities, resource choices, and business reviews. |
+| [`$cos-strategy`](skills/cos-strategy/SKILL.md) | Market opportunities, competitors, business models, and strategic options. |
+| [`$cos-pm`](skills/cos-pm/SKILL.md) | Project plans, milestones, dependencies, risks, and delivery changes. |
+| [`$cos-product`](skills/cos-product/SKILL.md) | Requirements, PRDs, MVP scope, roadmaps, and acceptance criteria. |
+| [`$cos-researcher`](skills/cos-researcher/SKILL.md) | User interviews, usability studies, surveys, and research analysis. |
+| [`$cos-designer`](skills/cos-designer/SKILL.md) | Interfaces, user flows, design systems, usability, and design handoff. |
+| [`$cos-architect`](skills/cos-architect/SKILL.md) | System boundaries, architecture decisions, APIs, data, and migrations. |
+| [`$cos-coder`](skills/cos-coder/SKILL.md) | Implementation, bug fixes, refactoring, and API integration. |
+| [`$cos-ai-engineer`](skills/cos-ai-engineer/SKILL.md) | LLM integration, RAG, agents, prompts, and model evaluation. |
+| [`$cos-qa`](skills/cos-qa/SKILL.md) | Test strategy, regression, defect reproduction, and release quality. |
+| [`$cos-sre`](skills/cos-sre/SKILL.md) | Deployments, SLOs, alerts, capacity, incidents, and recovery. |
+| [`$cos-security`](skills/cos-security/SKILL.md) | Threat modeling, code security review, access control, and remediation. |
+| [`$cos-data`](skills/cos-data/SKILL.md) | Metrics, SQL analysis, funnels, retention, experiments, and dashboards. |
+| [`$cos-brand`](skills/cos-brand/SKILL.md) | Positioning, naming, brand story, voice, and visual direction. |
+| [`$cos-marketing`](skills/cos-marketing/SKILL.md) | Go-to-market plans, campaigns, channels, launches, and budgets. |
+| [`$cos-content`](skills/cos-content/SKILL.md) | Articles, website copy, case studies, scripts, and editing. |
+| [`$cos-growth`](skills/cos-growth/SKILL.md) | Funnel diagnosis, conversion, retention, and growth experiments. |
+| [`$cos-sales`](skills/cos-sales/SKILL.md) | Customer discovery, opportunities, proposals, objections, and negotiation. |
+| [`$cos-presales`](skills/cos-presales/SKILL.md) | Technical discovery, solution briefs, demos, RFPs, and pilots. |
+| [`$cos-customer-success`](skills/cos-customer-success/SKILL.md) | Onboarding, adoption, success plans, business reviews, and renewal risk. |
+| [`$cos-support`](skills/cos-support/SKILL.md) | Support tickets, troubleshooting, replies, escalation, and help articles. |
+| [`$cos-operations`](skills/cos-operations/SKILL.md) | Business SOPs, service operations, process improvement, and metrics. |
+| [`$cos-knowledge`](skills/cos-knowledge/SKILL.md) | Knowledge bases, SOPs, training materials, and document governance. |
+| [`$cos-finance`](skills/cos-finance/SKILL.md) | Budgets, cash flow, unit economics, forecasts, and variance analysis. |
+| [`$cos-hr`](skills/cos-hr/SKILL.md) | Organization design, role definitions, performance, and development. |
+| [`$cos-recruiter`](skills/cos-recruiter/SKILL.md) | Job descriptions, interviews, scorecards, and candidate assessment. |
+| [`$cos-legal`](skills/cos-legal/SKILL.md) | Contract review, privacy mapping, legal research, and revision drafts. |
+| [`$cos-procurement`](skills/cos-procurement/SKILL.md) | Sourcing, quote comparison, vendor selection, and supplier evaluation. |
