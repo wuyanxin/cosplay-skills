@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-legal · 法务与合规分析助手"
+  short_description: "以法务与合规分析助手视角完成专业工作，明确交付物、证据、验收标准与协作交接"
+  default_prompt: "请使用 $cos-legal，根据当前目标和材料完成法务与合规分析助手工作，交付可直接使用的成果。"

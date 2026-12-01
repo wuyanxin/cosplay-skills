@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-researcher · 用户研究员"
+  short_description: "以用户研究员视角完成专业工作，明确交付物、证据、验收标准与协作交接"
+  default_prompt: "请使用 $cos-researcher，根据当前目标和材料完成用户研究员工作，交付可直接使用的成果。"

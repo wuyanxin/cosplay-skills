@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-strategy · Strategy Analyst"
+  short_description: "Strategy Analyst workflows and outputs"
+  default_prompt: "Use $cos-strategy to complete this task using the available materials and deliver an actionable result."

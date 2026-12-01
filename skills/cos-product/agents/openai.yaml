@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-product · Product Manager"
+  short_description: "Product Manager workflows and outputs"
+  default_prompt: "Use $cos-product to complete this task using the available materials and deliver an actionable result."

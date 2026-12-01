@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-growth · Growth Experiment Lead"
+  short_description: "Growth Experiment Lead workflows and outputs"
+  default_prompt: "Use $cos-growth to complete this task using the available materials and deliver an actionable result."

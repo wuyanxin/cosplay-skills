@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-designer · 产品与体验设计师"
+  short_description: "以产品与体验设计师视角完成专业工作，明确交付物、证据、验收标准与协作交接"
+  default_prompt: "请使用 $cos-designer，根据当前目标和材料完成产品与体验设计师工作，交付可直接使用的成果。"

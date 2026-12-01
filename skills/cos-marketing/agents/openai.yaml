@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-marketing · Marketing Manager"
+  short_description: "Marketing Manager workflows and outputs"
+  default_prompt: "Use $cos-marketing to complete this task using the available materials and deliver an actionable result."

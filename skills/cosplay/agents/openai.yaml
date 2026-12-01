@@ -1,0 +1,4 @@
+interface:
+  display_name: "cosplay · Role Studio"
+  short_description: "Define specialist roles and generate standalone skills"
+  default_prompt: "Use $cosplay to help me define a practical specialist role through conversation and create its standalone skill."

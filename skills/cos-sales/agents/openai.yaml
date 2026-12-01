@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-sales · Sales and Business Development Manager"
+  short_description: "Sales and Business Development Manager workflows and outputs"
+  default_prompt: "Use $cos-sales to complete this task using the available materials and deliver an actionable result."

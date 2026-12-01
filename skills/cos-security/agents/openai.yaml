@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-security · Security Engineer"
+  short_description: "Security Engineer workflows and outputs"
+  default_prompt: "Use $cos-security to complete this task using the available materials and deliver an actionable result."

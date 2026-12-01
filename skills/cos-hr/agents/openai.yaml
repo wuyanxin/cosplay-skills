@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-hr · People and Organization Partner"
+  short_description: "People and Organization Partner workflows and outputs"
+  default_prompt: "Use $cos-hr to complete this task using the available materials and deliver an actionable result."

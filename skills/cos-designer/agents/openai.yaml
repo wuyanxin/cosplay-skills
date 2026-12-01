@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-designer · Product and Experience Designer"
+  short_description: "Product and Experience Designer workflows and outputs"
+  default_prompt: "Use $cos-designer to complete this task using the available materials and deliver an actionable result."

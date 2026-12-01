@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-security · 安全工程师"
+  short_description: "以安全工程师视角完成专业工作，明确交付物、证据、验收标准与协作交接"
+  default_prompt: "请使用 $cos-security，根据当前目标和材料完成安全工程师工作，交付可直接使用的成果。"

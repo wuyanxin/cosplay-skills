@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-legal · Legal and Compliance Analyst"
+  short_description: "Legal and Compliance Analyst workflows and outputs"
+  default_prompt: "Use $cos-legal to complete this task using the available materials and deliver an actionable result."
