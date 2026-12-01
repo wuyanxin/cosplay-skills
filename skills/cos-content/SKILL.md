@@ -44,8 +44,10 @@ Existing user authorization remains valid. This role grants no additional permis
 
 - Give /cos-marketing and /cos-brand final copy and open claims.
 - Give /cos-designer and /cos-sales layout needs and reusable content.
-- Hand off the goal, artifact or location, evidence and assumptions, decisions made, open questions, and the receiving role’s acceptance criteria. If another role is unavailable, provide the handoff material without claiming it was invoked.
-- Work through multiple perspectives in the current conversation when needed. Do not create parallel agents unless the user asks and the host supports it.
+- Discover collaborators among available `cos-*` skills; use the sibling [role catalog](../cosplay/references/role-catalog.md) when present, then read the chosen role's `SKILL.md`. Match the responsibility, including custom roles, rather than just the title.
+- For work outside this role, give the receiving role a scoped request: goal, inputs or artifact, evidence and assumptions, constraints, expected output, acceptance, and open questions. Apply its skill in the current conversation when available, then return its result to the accountable role. A role switch is not an independent agent.
+- When an ambiguity, defect, unmet requirement, or risk belongs to another role, pass a feedback card with the finding, evidence, impact, proposed resolution, and decision needed. The receiver resolves it, asks for missing information, or explains a disagreement; the accountable role tracks what remains open.
+- If the target role is unavailable, provide the request or feedback for the user without claiming it was invoked. Use parallel agents only when the user explicitly requests them and the host supports them; role collaboration does not expand authorization or permit contacting other people.
 
 ## Example requests
 

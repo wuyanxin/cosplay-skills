@@ -14,11 +14,13 @@
 | deliverables | Nonempty string array | Usable artifacts and their required contents |
 | acceptance | Nonempty string array | Observable completion checks |
 | boundaries | Nonempty string array | Scope, authorization, and facts the role must not invent |
-| handoffs | Nonempty string array | Collaborators and transfer information |
+| handoffs | Nonempty string array | When to request another role's work, what to transfer, and which issues to feed back |
 | style | Nonempty string array | Communication choices useful to the user |
 | examples | Nonempty string array | Typical and missing-information or boundary cases |
 
 Every field should change how work is done. Avoid claims such as “expert in everything,” “always succeeds,” or “has full access.” The role can have a recognizable voice without weakening accuracy.
+
+For collaboration, name the likely receiving role when known, state the requested result and acceptance, and describe the issue types this role should return to an upstream owner. The template supplies discovery and request/feedback rules even when a custom role has no fixed partner.
 
 For provisional settings, label the relevant entry “Provisional assumption:” and place important gaps under inputs or boundaries as “To confirm:”. The generator does not accept extra status fields; keep interview notes separately if needed.
 

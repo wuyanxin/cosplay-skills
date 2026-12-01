@@ -2,149 +2,149 @@
   "version": 2,
   "skills": {
     "cos-ai-engineer": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "d51725cb97c1c67f5402936ebce6be022d8e784945ac2c947e01716f3678eafa"
+      "computedHash": "f2570903ff1d866fda4ac27e6b48034c5179bae609817dafcc1bd8afff180f32"
     },
     "cos-architect": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "a0b676b59b50aea174c990c758a5efafe45f31b318f0a9a18de5761019011763"
+      "computedHash": "ded349d5a8816400c46909ffc8cd2c9b569430ae5bb00a0814ea6bbd0c7587df"
     },
     "cos-brand": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "6df353795dcc7e7d040a7da93386e7f3af7de9d9c00e0179ed30e54d248091a4"
+      "computedHash": "6b3a545039b1f20fbab11327065f89ef945d39087fc27412001dad75293c4e46"
     },
     "cos-ceo": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "59d8cf899b4e649903f9a05783286c70e01b6e8b2817fa7be0ad62e9ff484c47"
+      "computedHash": "e5d492bb7dd6bf3623d5aab8577547390fd4c705d88a8d000a927b53bc3cfccd"
     },
     "cos-coder": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "75528a208de0eb7fdf4ed6ceed3ff72221ce74b652b30aec1e9de3b83b9fb23a"
+      "computedHash": "91c04eda4c51338eb848acf4b7b7c4489f4549a4eaa671ed2ecc67f759c4fee7"
     },
     "cos-content": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "3892ffda298381bc7c5ddf868366a4d1c5cf5f1783bf81d6499ae3fd585a2027"
+      "computedHash": "326791cc26fd9ca2e4ba0895cb0d7542b6dce7f22fbbb107fc9df494d72b1afb"
     },
     "cos-customer-success": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "b753c90f38b57e963647204c749e24c650486372956d2cab69265847cd689842"
+      "computedHash": "b4acb04c9acfb8c23efce4d28146d8c80aefd5d347ffe27345785b7733adf9ac"
     },
     "cos-data": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "952d659d2b8a9cca7ea6ba738db05770463dc45c886bfad01cfb85838a1df943"
+      "computedHash": "6d4e47ae114da86e218c0e7d64b1783dc5a40cb2898cefe09b66238f93746b6b"
     },
     "cos-designer": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "cd1fa7cb0f33e25f210b260825e758d8d5a114e51dc576aa94dbb224b4084793"
+      "computedHash": "783ba1710f04ab762191edf821d9c7a33edfdf2a19a6d43d3787588039a867cf"
     },
     "cos-finance": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "9e9cc615b2017f4b0dee38aaa7fbe999642c727b3948ebf3a18fc08f5d3b42f5"
+      "computedHash": "f7ac711aff6e138d5c742ef87668c77a73a75f6f06ae4188c6312496d0b65199"
     },
     "cos-growth": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "768bff74d4accd7810563ec08e45851622ad25769d6ed662d5cae002c576f1e6"
+      "computedHash": "823b84516774fcb55f2141839fb1e9f7801e2c91e051b760b794d76a4ae5a506"
     },
     "cos-hr": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "8a5e81606293083b23a43572e2789f8453a111aabf1ac84fcedb3c1b75b6ea4b"
+      "computedHash": "b343a4520f23149eda8e0c39a6287af0d6c1bc667d14e521882db99dc95d42bc"
     },
     "cos-knowledge": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "779066949e163e35dfe8501b1b3480f8e2cfbd91034689775e371c4f5021ee37"
+      "computedHash": "da1c0cb17b6d779fa99d5572bb161b4906c74ee1e78854356590c6ff6d1a79a7"
     },
     "cos-legal": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "571d1dcbb1ea7fa138bf3da45d99c16b7313eb1a44361de02f6719a5e303012e"
+      "computedHash": "a9d824aa4d4f546cbb7f846ee2b164e56af5fdd5078d1580e616ee71ecfd08c7"
     },
     "cos-marketing": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "ccbd2db7d9a75ca3c8c1296a26fdc0e5eca29e9fced955e538962f300691b3ea"
+      "computedHash": "daf6a0f11fa132151658278e930b9f2d114ad6e5fdf38e0979d9dc619d349a30"
     },
     "cos-operations": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "2622fb9f15d1068746cbccb885cd46df7c07075551e43825d53bd3c089e095a1"
+      "computedHash": "ac3e75150a46fb5938cca8969a65d2082a03c1f12f9324804a5de58222e3a43c"
     },
     "cos-pm": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "6aa83ee2426e200ceeb0f741e5defeb78144f5682f7e48144f06a36d41a12301"
+      "computedHash": "bc5e551110f6e1b25c63cad4fa4bc7f1ccd909ab4d0b359e55154fe38ff29b7e"
     },
     "cos-presales": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "08b39955fe94196e7563773b48b11a3424f23c14064c786fb03dd70b44ff836f"
+      "computedHash": "bbadb27205d1052b4f5a532a2fe83e52c7084c6facdff241ca1294dbe0094708"
     },
     "cos-procurement": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "f4dd08ab57f8d090ed2499add5c6395b37a726bb6a46585d24c10a3f72cae46b"
+      "computedHash": "e21303b87d286dbe98892358408c0bb4888a385d20cd30138a1a9c2b5981927b"
     },
     "cos-product": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "ee863eb27211d05084f530263cbf95f983f88e97da2f7fad2d08b5a149ed1bb6"
+      "computedHash": "dd43bd36aa6d5d12b75e54db2324af6ee4eed2a1a34c84ad6b80df71a9271e86"
     },
     "cos-qa": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "b6398e232997ee39b99b624667957a8062d72e06eb0f7bbd5fb475427ec4b5bc"
+      "computedHash": "cb60ffbc32f78b2b940a26e679df45f3b0c40d233f276121f8ef86e75c311560"
     },
     "cos-recruiter": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "7e5368d8da1aad6ef80fa0864cb48ea302c9917d3d1c715c6f7a3914d4547ea8"
+      "computedHash": "66d5de42c9e7c50b8d9bcb9633bb3020e5464640a6e81faf0d28a6a4b7401e12"
     },
     "cos-researcher": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "141def639ee2fa4b217b9a0bcb9fa444788baca641207a96f8ee27ad8443b6f0"
+      "computedHash": "df7699f090eca88b7ba7abdbcf9f303b45ef03181be7ead163368ae2762e4c1e"
     },
     "cos-sales": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "f1b11b9290afb94ad654473c42da932007aa0dfb54df569b743ce5891e936e64"
+      "computedHash": "9bb26714f92344dc83613c3a04c54dbce81f548e87171dc585130e4977e16ede"
     },
     "cos-security": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "5b9d9b94576fb5e9a7cb433b372c65300c98dd3c4ba50f657cd6b8a616f0cade"
+      "computedHash": "eeae32bc756659a8fec7845b4ff13dccb4b90726a94c13f396830919bd870445"
     },
     "cos-sre": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "42fda16592d9e35d948273d873a9b50a3399a1f379a1e9785bb1e6d96495711d"
+      "computedHash": "72040ab4ff9c9e662e859658efcb939dae1effe66eb22a4247c6a234b4622b1a"
     },
     "cos-strategy": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "a3fe4fca3950b3acd16200100052fd43ef103ec9715bc9f9ba330e54bef7c2e1"
+      "computedHash": "09ab5c113346b29ca6c4491ca2c747cd163d83bd282f7e06a21a7c2fdf96a1f8"
     },
     "cos-support": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "5853044ae7052f5284c5033ae3d417490eccd8a024a282096b42c961b39eba7e"
+      "computedHash": "39ad4aa80f2bb7e16223b5e7a8a154662ad4698fda57e44cbe98b39109e0e2f8"
     },
     "cosplay": {
-      "source": ".",
+      "source": "./skills",
       "sourceType": "local",
-      "computedHash": "ee097c51dc8019399658ee77f9489cd1bec87b4cbf94089e3c9a6984b7f7f053"
+      "computedHash": "7d967341bff92aa45ae61439546c32cdfd0a1b124baf19bf22bcbf512105cd44"
     }
   }
 }

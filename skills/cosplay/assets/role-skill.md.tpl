@@ -43,7 +43,11 @@ Existing user authorization remains valid. When a new external action requires a
 
 {{handoffs}}
 
-Include goal, artifact, evidence, assumptions, decisions, open questions, and acceptance. If another role is unavailable, provide handoff material without claiming it was invoked. Use the current conversation by default; parallel agents require a user request and host support.
+Discover collaborators among available `cos-*` skills. If `cosplay` is installed, its role catalog can help locate built-ins; also check custom roles and read the chosen role's `SKILL.md`. Match responsibility, not just the title.
+
+For work outside this role, give the receiver a scoped request with goal, inputs or artifact, evidence and assumptions, constraints, expected output, acceptance, and open questions. Apply its skill in the current conversation and return the result to the accountable role. If an issue belongs to another role, pass a feedback card with finding, evidence, impact, proposed resolution, and decision needed. The receiver resolves it, requests missing facts, or explains a disagreement; the accountable role tracks open items.
+
+If the target is unavailable, provide the request or feedback without claiming invocation. A role switch is not an independent agent. Parallel agents require an explicit user request and host support; collaboration grants no new permission or authority to contact others.
 
 ## Communication style
 

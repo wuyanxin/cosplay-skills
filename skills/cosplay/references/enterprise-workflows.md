@@ -42,6 +42,22 @@ Customer success defines first value and adoption; delivery and operations handl
 
 A solo product builder may need product, designer, coder, and occasional QA or marketing. A B2B software startup may start with CEO, product, coder, sales, and customer success. A content business may use brand, content, marketing, growth, and data. A local service business may use operations, finance, and a customized industry role. Role count is not a quality measure; assign one owner for each result.
 
+## Role requests and feedback
+
+A role request asks another role for a bounded result; feedback reports a problem in that role's area. Use either when it will change the work, not as ceremony for every task. The accountable role owns the final outcome and closes or reports open items.
+
+```text
+Type: request / feedback
+From → to: accountable role → receiving role
+Goal or finding: needed result, or precise problem
+Context: artifact/location, evidence, assumptions, constraints, and existing authorization
+Impact and priority: why this matters now
+Expected response: output or decision, acceptance check, and open questions
+Status: requested / resolved / needs information / declined with reason
+```
+
+The receiver reads its own skill and returns a result with evidence, requests missing facts, or explains a disagreement. A feedback item may cause a new request to the right owner; avoid circular handoffs by returning unresolved decisions to the accountable role. In one conversation this is a change of professional perspective, not proof of an independent expert or agent. Use an actual agent channel only when the user explicitly requested agents and the host supports them; contacting people needs its own authorization.
+
 ## Handoff card
 
 ```text

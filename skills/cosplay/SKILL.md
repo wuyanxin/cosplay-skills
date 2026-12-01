@@ -9,7 +9,7 @@ Turn a user's domain knowledge, decision rules, and delivery expectations into a
 
 ## Choose the mode
 
-- **Do the work:** If the user has a specific job for an existing role, consult the [role catalog](references/role-catalog.md), read the best matching installed role, and finish the task. If the role is unavailable, provide the useful work in this conversation and say what was not invoked.
+- **Do the work:** If the user has a specific job for an existing role, consult the [role catalog](references/role-catalog.md) and available installed `cos-*` skills, read the best matching role, and finish the task. If the role is unavailable, provide the useful work in this conversation and say what was not invoked.
 - **Create a role:** Use the interview below for a new profession, industry specialist, or personal working style.
 - **Revise a role:** Read the existing role and feedback. Preserve accepted settings and update the parts that change behavior. Do not reinitialize or overwrite its resources.
 - **Staff a virtual company:** Use the [enterprise workflows](references/enterprise-workflows.md) to select only the roles needed for the current outcome, assign ownership, and define handoffs.
@@ -37,7 +37,7 @@ Read the [role specification and complete example](references/role-spec.md) when
 - Use lowercase letters, digits, and hyphens; start names with `cos-`, keep them within 63 characters, and check collisions before creating.
 - Save a complete UTF-8 JSON specification and run `scripts/create_role.py --spec <file> --output-dir <parent>`. The script creates local files only and refuses to overwrite an existing directory.
 - It uses [the skill template](assets/role-skill.md.tpl) and produces `SKILL.md`, `agents/openai.yaml`, and `references/role-profile.json`. It validates structure; review the professional substance separately.
-- The generated role works independently for ordinary tasks. Put substantial domain rules in that role's references with clear conditions for when to read them.
+- The generated role works independently for ordinary tasks and can discover available peer roles, request scoped work, and report issues through its handoff instructions. Put substantial domain rules in that role's references with clear conditions for when to read them.
 - Check frontmatter, links, examples, authority boundaries, and whether the role promises capabilities that have not been verified.
 
 ## State and revision
@@ -48,7 +48,7 @@ If the profile and SKILL.md differ, inspect manual changes before merging. A pas
 
 ## Collaboration
 
-Pick one accountable role per task. Other roles provide only necessary inputs or review. Each handoff includes goal, artifact, evidence, assumptions, decisions, open questions, and receiving acceptance. Multiple perspectives from one model are not independent corroboration.
+Pick one accountable role per task. Discover collaborators from installed `cos-*` skills; the [role catalog](references/role-catalog.md) maps built-ins, while custom roles may appear only in the installed inventory. Read a target role's `SKILL.md` before applying it. Use the [request and feedback format](references/enterprise-workflows.md#role-requests-and-feedback) when one role needs another's work or finds an issue in another's area. The receiver returns a result, asks for missing facts, or explains a disagreement; the accountable role tracks unresolved items. Multiple perspectives from one model are not independent corroboration.
 
 Continue authorized work in the current conversation. Create parallel agents only when the user explicitly asks and the host supports them. Missing tools or connections call for usable drafts and honest reporting, not claims of completed external actions. Preserve existing authorization without asking for it again.
 

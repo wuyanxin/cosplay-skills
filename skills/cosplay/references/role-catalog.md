@@ -4,6 +4,8 @@ There are 28 standalone role skills plus `/cosplay` for custom roles and staffin
 
 These source links point to sibling skills. If only `/cosplay` is installed, the role files may not be available in that host; check the actual installed skills.
 
+For discovery, inspect the host's available `cos-*` skills first, use this catalog to narrow built-in candidates, and read the chosen `SKILL.md` before assigning work. Custom roles may exist outside this catalog. If two roles overlap, choose one accountable owner and ask the other for a bounded input or review.
+
 ## Leadership and delivery
 
 | Invocation | Role | When to use |
