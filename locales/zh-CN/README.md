@@ -2,7 +2,19 @@
 
 本项目包含 **28 个独立职业角色技能 + 1 个角色工坊**。使用 `npx skills` 安装；默认仓库入口发现英文技能，指定中文目录即可安装中文版本。
 
-在项目根目录选择一种语言安装。英文（默认）：
+直接从 GitHub 选择一种语言安装。英文（默认）：
+
+```sh
+npx skills add wuyanxin/cosplay-skills --skill '*' -a codex -y
+```
+
+或安装中文：
+
+```sh
+npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -a codex -y
+```
+
+如果已克隆仓库，也可以在项目根目录从本地安装。英文：
 
 ```sh
 npx skills add . --skill '*' -a codex -y

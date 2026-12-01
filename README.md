@@ -10,7 +10,19 @@ The role studio, `$cosplay`, helps users define and revise domain-specific roles
 
 ## Install
 
-From the repository root, choose one edition to install for Codex with [`npx skills`](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). Install English (default):
+Install directly from GitHub with [`npx skills`](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). Choose one edition. English (default):
+
+```sh
+npx skills add wuyanxin/cosplay-skills --skill '*' -a codex -y
+```
+
+Chinese:
+
+```sh
+npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -a codex -y
+```
+
+To install from a local clone instead, run one of these from the repository root. English:
 
 ```sh
 npx skills add . --skill '*' -a codex -y
