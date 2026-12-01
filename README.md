@@ -1,6 +1,6 @@
 # Cosplay Skills
 
-A collection of 28 independent professional skills and one role studio for a virtual company. The default skills are in English; a Chinese edition is available.
+Cosplay Skills helps AI examine a problem through different professional perspectives, such as product, design, engineering, sales, and operations. Use one role for a focused task, or `$cosplay` to bring several viewpoints together, expose trade-offs, and plan next steps. The collection includes 28 role skills and one role studio. English is the default; a Chinese edition is available.
 
 ## Install
 
@@ -33,7 +33,7 @@ $cos-coder Fix duplicate form submissions in this repository and run the relevan
 
 $cosplay Help me define a coffee-shop inventory and waste role through conversation.
 
-$cosplay Staff a five-person B2B software team from discovery through launch.
+$cosplay Review this product launch from product, design, engineering, sales, and support perspectives. Identify trade-offs and next steps.
 ```
 
 ## Built-in roles
