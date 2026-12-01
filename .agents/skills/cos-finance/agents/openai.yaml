@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-finance · Financial Planning Analyst"
+  short_description: "Financial Planning Analyst workflows and outputs"
+  default_prompt: "Use $cos-finance to complete this task using the available materials and deliver an actionable result."

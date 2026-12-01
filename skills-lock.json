@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "skills": {
+    "cos-ai-engineer": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "d51725cb97c1c67f5402936ebce6be022d8e784945ac2c947e01716f3678eafa"
+    },
+    "cos-architect": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "a0b676b59b50aea174c990c758a5efafe45f31b318f0a9a18de5761019011763"
+    },
+    "cos-brand": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "6df353795dcc7e7d040a7da93386e7f3af7de9d9c00e0179ed30e54d248091a4"
+    },
+    "cos-ceo": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "59d8cf899b4e649903f9a05783286c70e01b6e8b2817fa7be0ad62e9ff484c47"
+    },
+    "cos-coder": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "75528a208de0eb7fdf4ed6ceed3ff72221ce74b652b30aec1e9de3b83b9fb23a"
+    },
+    "cos-content": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "3892ffda298381bc7c5ddf868366a4d1c5cf5f1783bf81d6499ae3fd585a2027"
+    },
+    "cos-customer-success": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "b753c90f38b57e963647204c749e24c650486372956d2cab69265847cd689842"
+    },
+    "cos-data": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "952d659d2b8a9cca7ea6ba738db05770463dc45c886bfad01cfb85838a1df943"
+    },
+    "cos-designer": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "cd1fa7cb0f33e25f210b260825e758d8d5a114e51dc576aa94dbb224b4084793"
+    },
+    "cos-finance": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "9e9cc615b2017f4b0dee38aaa7fbe999642c727b3948ebf3a18fc08f5d3b42f5"
+    },
+    "cos-growth": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "768bff74d4accd7810563ec08e45851622ad25769d6ed662d5cae002c576f1e6"
+    },
+    "cos-hr": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "8a5e81606293083b23a43572e2789f8453a111aabf1ac84fcedb3c1b75b6ea4b"
+    },
+    "cos-knowledge": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "779066949e163e35dfe8501b1b3480f8e2cfbd91034689775e371c4f5021ee37"
+    },
+    "cos-legal": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "571d1dcbb1ea7fa138bf3da45d99c16b7313eb1a44361de02f6719a5e303012e"
+    },
+    "cos-marketing": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "ccbd2db7d9a75ca3c8c1296a26fdc0e5eca29e9fced955e538962f300691b3ea"
+    },
+    "cos-operations": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "2622fb9f15d1068746cbccb885cd46df7c07075551e43825d53bd3c089e095a1"
+    },
+    "cos-pm": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "6aa83ee2426e200ceeb0f741e5defeb78144f5682f7e48144f06a36d41a12301"
+    },
+    "cos-presales": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "08b39955fe94196e7563773b48b11a3424f23c14064c786fb03dd70b44ff836f"
+    },
+    "cos-procurement": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "f4dd08ab57f8d090ed2499add5c6395b37a726bb6a46585d24c10a3f72cae46b"
+    },
+    "cos-product": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "ee863eb27211d05084f530263cbf95f983f88e97da2f7fad2d08b5a149ed1bb6"
+    },
+    "cos-qa": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "b6398e232997ee39b99b624667957a8062d72e06eb0f7bbd5fb475427ec4b5bc"
+    },
+    "cos-recruiter": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "7e5368d8da1aad6ef80fa0864cb48ea302c9917d3d1c715c6f7a3914d4547ea8"
+    },
+    "cos-researcher": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "141def639ee2fa4b217b9a0bcb9fa444788baca641207a96f8ee27ad8443b6f0"
+    },
+    "cos-sales": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "f1b11b9290afb94ad654473c42da932007aa0dfb54df569b743ce5891e936e64"
+    },
+    "cos-security": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "5b9d9b94576fb5e9a7cb433b372c65300c98dd3c4ba50f657cd6b8a616f0cade"
+    },
+    "cos-sre": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "42fda16592d9e35d948273d873a9b50a3399a1f379a1e9785bb1e6d96495711d"
+    },
+    "cos-strategy": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "a3fe4fca3950b3acd16200100052fd43ef103ec9715bc9f9ba330e54bef7c2e1"
+    },
+    "cos-support": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "5853044ae7052f5284c5033ae3d417490eccd8a024a282096b42c961b39eba7e"
+    },
+    "cosplay": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "ee097c51dc8019399658ee77f9489cd1bec87b4cbf94089e3c9a6984b7f7f053"
+    }
+  }
+}

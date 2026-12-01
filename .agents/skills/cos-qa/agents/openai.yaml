@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-qa · Quality Engineer"
+  short_description: "Quality Engineer workflows and outputs"
+  default_prompt: "Use $cos-qa to complete this task using the available materials and deliver an actionable result."

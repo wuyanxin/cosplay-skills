@@ -1,22 +1,28 @@
 # cosplay 中文版
 
-本项目包含 **28 个独立职业角色技能 + 1 个角色工坊**。默认安装英文，传入 `--lang zh` 安装中文。
+本项目包含 **28 个独立职业角色技能 + 1 个角色工坊**。使用 `npx skills` 安装；默认仓库入口发现英文技能，指定中文目录即可安装中文版本。
 
-在项目根目录运行：
-
-```sh
-python3 scripts/install.py --lang zh
-```
-
-默认安装到全局 `~/.agents/skills`。安装到当前项目、只选部分角色或预览操作：
+在项目根目录选择一种语言安装。英文（默认）：
 
 ```sh
-python3 scripts/install.py --scope project --lang zh
-python3 scripts/install.py --lang zh --skill cosplay --skill cos-designer
-python3 scripts/install.py --lang zh --dry-run
+npx skills add . --skill '*' -a codex -y
 ```
 
-`--lang zh-CN` 等同于 `--lang zh`。安装器创建软链接；已有链接若指向本仓库的英文或中文版本，可以安全切换，其他同名文件不会被覆盖。Codex 会话若在安装前启动，请新建会话刷新技能清单。
+或安装中文：
+
+```sh
+npx skills add ./locales/zh-CN/skills --skill '*' -a codex -y
+```
+
+默认安装到当前项目的 `.agents/skills`。加 `-g` 安装到全局 `~/.agents/skills`；也可以只选部分角色或列出可安装技能：
+
+```sh
+npx skills add ./locales/zh-CN/skills --skill '*' -g -a codex -y
+npx skills add ./locales/zh-CN/skills --skill cosplay --skill cos-designer -a codex -y
+npx skills add ./locales/zh-CN/skills --list
+```
+
+`npx skills` 没有语言参数，**来源目录就是语言选择参数**。对同名技能安装另一种语言会替换现有安装。CLI 会记录项目安装的 `skills-lock.json`，并复制本地来源技能；修改源码后需要重新安装。Codex 会话若在安装前启动，请新建会话刷新技能清单。
 
 `/cosplay` 等是角色称呼，Codex 中使用 `$cosplay`、`$cos-designer`、`$cos-coder`。斜杠是否为原生命令取决于宿主。角色工坊通过多轮对话定义垂直领域角色，生成独立技能，并可按任务组织虚拟企业协作。
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-researcher · User Researcher"
+  short_description: "User Researcher workflows and outputs"
+  default_prompt: "Use $cos-researcher to complete this task using the available materials and deliver an actionable result."

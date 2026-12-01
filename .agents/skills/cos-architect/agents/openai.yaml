@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-architect · Software Architect"
+  short_description: "Software Architect workflows and outputs"
+  default_prompt: "Use $cos-architect to complete this task using the available materials and deliver an actionable result."

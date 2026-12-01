@@ -1,6 +1,6 @@
 # cosplay
 
-A bilingual skill collection for a virtual company: **28 independent professional roles** and **one role studio**. English is the default. Install Chinese with `--lang zh`.
+A bilingual skill collection for a virtual company: **28 independent professional roles** and **one role studio**. English is the default; select the Chinese source directory when installing the Chinese edition.
 
 The role studio, `$cosplay`, helps users define and revise domain-specific roles through conversation, then generates standalone `cos-*` skills. Built-in roles such as `$cos-designer` and `$cos-coder` can be installed and used independently.
 
@@ -10,25 +10,35 @@ The role studio, `$cosplay`, helps users define and revise domain-specific roles
 
 ## Install
 
-From the repository root, link all skills to `~/.agents/skills`:
+From the repository root, choose one edition to install for Codex with [`npx skills`](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). Install English (default):
 
 ```sh
-python3 scripts/install.py                 # English (default)
-python3 scripts/install.py --lang zh       # Chinese
+npx skills add . --skill '*' -a codex -y
 ```
 
-Use `--scope project` for the current project's `.agents/skills`, or choose specific roles:
+Or install Chinese:
 
 ```sh
-python3 scripts/install.py --scope project --lang zh
-python3 scripts/install.py --skill cosplay --skill cos-designer
-python3 scripts/install.py --lang zh --skill cosplay --skill cos-coder
-python3 scripts/install.py --lang zh --dry-run
+npx skills add ./locales/zh-CN/skills --skill '*' -a codex -y
 ```
 
-`--lang zh-CN` also works. `--project-root PATH` changes the project root; `--target PATH` specifies a skills directory directly. A normal project skills directory receives one link per selected skill. If `.agents/skills` already links to this repository's complete English or Chinese bundle, installing all skills switches that link. Existing per-skill links are switched only when they point to this repository's English or Chinese bundle. Unrelated same-name skills and directories are left untouched and cause a clear error.
+These commands install into the current project's `.agents/skills`. Add `-g` for a global installation under `~/.agents/skills`; again, choose one edition:
 
-The installer uses symlinks, so source edits take effect without copying. Start a new Codex session if its skill list was loaded before installation. This repository's `.agents/skills` points to the default English bundle; the user-level links created in the earlier setup now also resolve to English. Running `--lang zh` switches the chosen installation to Chinese.
+```sh
+npx skills add . --skill '*' -g -a codex -y
+npx skills add ./locales/zh-CN/skills --skill '*' -g -a codex -y
+```
+
+Choose individual roles or inspect what the CLI will find:
+
+```sh
+npx skills add . --skill cosplay --skill cos-designer -a codex -y
+npx skills add ./locales/zh-CN/skills --skill cosplay -a codex -y
+npx skills add . --list
+npx skills list -a codex
+```
+
+The `skills` CLI does not have a language flag; the **source path is the language selector**. Installing the other source for the same skill name replaces that installation. The CLI records project installs in `skills-lock.json` and copies skills from local sources, so reinstall after editing source skills. Start a new Codex session if its skill list was loaded before installation.
 
 ## Roles
 
@@ -56,7 +66,7 @@ The Chinese role studio has its own Chinese template, generator messages, and [e
 
 ## Validate
 
-The generator and installer use Python 3's standard library. Validation additionally uses PyYAML:
+The role generator uses Python 3's standard library. Validation additionally uses PyYAML:
 
 ```sh
 python3 -m pip install -r requirements-dev.txt
@@ -64,4 +74,4 @@ python3 scripts/validate_skills.py
 python3 -m unittest discover -s tests -v
 ```
 
-The checks cover both bundles, skill names, metadata, links, matching role sets, and installer switching. Role instructions are working methods, not real-world credentials or permission to send, spend, sign, or deploy. Each role reports which external actions actually happened.
+The checks cover both bundles, skill names, metadata, links, and matching role sets. The installation commands above were verified with the `skills` CLI. Role instructions are working methods, not real-world credentials or permission to send, spend, sign, or deploy. Each role reports which external actions actually happened.

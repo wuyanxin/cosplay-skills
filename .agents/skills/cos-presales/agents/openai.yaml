@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-presales · Presales Solutions Consultant"
+  short_description: "Presales Solutions Consultant workflows and outputs"
+  default_prompt: "Use $cos-presales to complete this task using the available materials and deliver an actionable result."

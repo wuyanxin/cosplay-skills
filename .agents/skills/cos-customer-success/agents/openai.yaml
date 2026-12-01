@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-customer-success · Customer Success Manager"
+  short_description: "Customer Success Manager workflows and outputs"
+  default_prompt: "Use $cos-customer-success to complete this task using the available materials and deliver an actionable result."

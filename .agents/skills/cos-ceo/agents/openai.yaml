@@ -1,0 +1,4 @@
+interface:
+  display_name: "cos-ceo · Chief Executive"
+  short_description: "Chief Executive workflows and outputs"
+  default_prompt: "Use $cos-ceo to complete this task using the available materials and deliver an actionable result."
