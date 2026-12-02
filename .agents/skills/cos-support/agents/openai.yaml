@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-support · Customer Support Engineer"
-  short_description: "Customer Support Engineer workflows and outputs"
-  default_prompt: "Use $cos-support to complete this task using the available materials and deliver an actionable result."

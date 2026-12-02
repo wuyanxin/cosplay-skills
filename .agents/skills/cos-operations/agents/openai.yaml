@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-operations · Business Operations Manager"
-  short_description: "Business Operations Manager workflows and outputs"
-  default_prompt: "Use $cos-operations to complete this task using the available materials and deliver an actionable result."

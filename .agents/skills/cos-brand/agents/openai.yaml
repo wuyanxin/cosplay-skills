@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-brand · Brand Strategist"
-  short_description: "Brand Strategist workflows and outputs"
-  default_prompt: "Use $cos-brand to complete this task using the available materials and deliver an actionable result."

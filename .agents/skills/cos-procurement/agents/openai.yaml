@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-procurement · Procurement Specialist"
-  short_description: "Procurement Specialist workflows and outputs"
-  default_prompt: "Use $cos-procurement to complete this task using the available materials and deliver an actionable result."

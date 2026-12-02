@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-sre · Site Reliability Engineer"
-  short_description: "Site Reliability Engineer workflows and outputs"
-  default_prompt: "Use $cos-sre to complete this task using the available materials and deliver an actionable result."

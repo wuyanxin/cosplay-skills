@@ -1,4 +1,0 @@
-interface:
-  display_name: "cosplay · Role Studio"
-  short_description: "Shape professional perspectives and coordinate role work"
-  default_prompt: "Use $cosplay to define a professional role’s perspective and working methods, save them as a reusable skill, and involve other roles as needed to complete the task."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-recruiter · Recruiting Specialist"
-  short_description: "Recruiting Specialist workflows and outputs"
-  default_prompt: "Use $cos-recruiter to complete this task using the available materials and deliver an actionable result."

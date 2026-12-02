@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-ai-engineer · AI Application Engineer"
-  short_description: "AI Application Engineer workflows and outputs"
-  default_prompt: "Use $cos-ai-engineer to complete this task using the available materials and deliver an actionable result."

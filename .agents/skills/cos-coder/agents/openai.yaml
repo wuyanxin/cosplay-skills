@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-coder · Software Engineer"
-  short_description: "Software Engineer workflows and outputs"
-  default_prompt: "Use $cos-coder to complete this task using the available materials and deliver an actionable result."

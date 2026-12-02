@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-data · Data Analyst"
-  short_description: "Data Analyst workflows and outputs"
-  default_prompt: "Use $cos-data to complete this task using the available materials and deliver an actionable result."

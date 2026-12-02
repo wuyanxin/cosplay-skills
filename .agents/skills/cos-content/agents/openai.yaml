@@ -1,4 +1,0 @@
-interface:
-  display_name: "cos-content · Content Strategist and Editor"
-  short_description: "Content Strategist and Editor workflows and outputs"
-  default_prompt: "Use $cos-content to complete this task using the available materials and deliver an actionable result."
