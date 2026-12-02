@@ -2,43 +2,47 @@
 
 Cosplay 是一种**轻量级 multi-agent 协作方式**：让 AI 切换不同职业角色的视角，运用各自的工作方法，共同完成任务。产品、设计、研发、销售、运营等**角色之间可以互相调用**，提出工作请求、返回结果，并把问题反馈给对应角色处理。
 
-可以从单个职业角色的视角完成具体任务，也可以用 `$cosplay` 定制角色、组织协作。技能文件保存各角色关注的问题、工作方法和职责，方便重复使用。本项目包含 28 个职业角色和一个角色工坊。
+这些角色采用可复用的 [Agent Skills](https://agentskills.io/) 格式。可以从单个职业角色的视角完成具体任务，也可以用 `cosplay` 技能定制角色、组织协作。技能文件保存各角色关注的问题、工作方法和职责，方便重复使用。本项目包含 28 个职业角色和一个角色工坊。
 
 默认在同一对话中顺序切换角色视角，共享当前上下文和产物，无需额外部署编排服务。独立并行 agent 需要用户明确要求，并由宿主提供支持；单纯切换角色不会创建独立 agent。
 
 ## 安装
 
-默认全局安装英文版：
+全局安装英文版。安装工具会让你选择支持的 Agent，例如 Claude Code、Codex、Cursor、Gemini CLI 或 OpenCode：
 
 ```sh
-npx skills add wuyanxin/cosplay-skills --skill '*' -g -a codex -y
+npx skills add wuyanxin/cosplay-skills --skill '*' -g
 ```
+
+如需非交互安装，可用 `-a` 指定一个或多个 Agent，例如 `-a codex -a claude-code -y`。安装目录和技能调用方式依赖具体 Agent，参见安装工具的[支持列表](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。若安装后没有立即出现技能，请新开一个 Agent 会话。
 
 ## 安装中文版
 
 需要中文技能时，改用以下命令全局安装；同名英文技能会被替换：
 
 ```sh
-npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -g -a codex -y
+npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -g
 ```
 
-技能安装在 `~/.agents/skills`。安装或切换语言后，新开一个 Codex 会话使用。
+中文版与英文版使用相同的技能名称；安装中文版会替换目标 Agent 中对应的英文技能。
 
 ## 使用案例
 
-在 Codex 对话中用 `$` 加技能名调用：
+在兼容的 Agent 中，可以用自然语言指定角色；具体调用语法取决于所用 Agent：
 
 ```text
-$cos-designer 设计一个移动端结账流程，列出页面结构、交互状态和可访问性检查。
+使用 cos-designer 技能设计一个移动端结账流程，列出页面结构、交互状态和可访问性检查。
 
-$cos-coder 修复这个项目中表单重复提交的问题，完成实现并运行相关测试。
+使用 cos-coder 技能修复这个项目中表单重复提交的问题，完成实现并运行相关测试。
 
-$cosplay 我经营一家独立咖啡店，想创建库存与损耗分析角色。请通过多轮对话帮我完成角色设定。
+使用 cosplay 技能帮我定义一个独立咖啡店的库存与损耗分析角色。请通过多轮对话完成角色设定。
 
-$cosplay 从产品、设计、研发、销售和客服视角评估这次产品发布，找出取舍并提出下一步行动。
+使用 cosplay 技能从产品、设计、研发、销售和客服视角评估这次产品发布，找出取舍并提出下一步行动。
 
-$cos-designer 设计结账流程，请 $cos-coder 检查实现约束，并把不清楚的业务规则反馈给 $cos-product。
+使用 cos-designer 技能设计结账流程，从 cos-coder 视角检查实现约束，并把不清楚的业务规则反馈给 cos-product。
 ```
+
+在 Codex 中，也可以用 `$` 明确调用技能，例如 `$cos-designer 设计移动端结账流程。`
 
 ## 角色如何互相调用
 

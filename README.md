@@ -2,45 +2,47 @@
 
 Cosplay is a **lightweight multi-agent approach**: AI switches between professional perspectives, applying each role's working methods to complete a shared task. Product, design, engineering, sales, and operations roles **can call each other** to request work, return results, and send problems back for a decision.
 
-Use one professional perspective for a focused task, or `$cosplay` to define a custom role and organize collaboration. Skills store each role’s focus, working methods, and responsibilities so they can be reused. The collection includes 28 professional roles and one role studio. English is the default; a Chinese edition is available.
+The roles are reusable [Agent Skills](https://agentskills.io/). Use one professional perspective for a focused task, or the `cosplay` skill to define a custom role and organize collaboration. Skills store each role’s focus, working methods, and responsibilities so they can be reused. The collection includes 28 professional roles and one role studio. English is the default; a Chinese edition is available.
 
 By default, collaboration happens through sequential switches between role perspectives in one conversation, sharing its context and artifacts. This lightweight multi-agent approach needs no separate orchestration service. Independent parallel agents require an explicit user request and support from the host; switching roles alone does not create them.
 
 ## Install
 
-Install all English skills globally for Codex:
+Install all English skills globally. The installer lets you choose a supported agent, such as Claude Code, Codex, Cursor, Gemini CLI, or OpenCode:
 
 ```sh
-npx skills add wuyanxin/cosplay-skills --skill '*' -g -a codex -y
+npx skills add wuyanxin/cosplay-skills --skill '*' -g
 ```
 
-The skills are installed in `~/.agents/skills`. Start a new Codex session after installation.
+For a non-interactive install, specify one or more agents with `-a`, such as `-a codex -a claude-code -y`. Installation paths and skill invocation vary by agent; see the installer's [supported agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Start a new agent session if the skills do not appear immediately.
 
 ## 安装中文版
 
 如需中文技能，运行以下命令全局安装；同名英文技能会被替换：
 
 ```sh
-npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -g -a codex -y
+npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-CN/skills --skill '*' -g
 ```
 
 查看[中文版 README](locales/zh-CN/README.md)，了解中文角色说明和示例。
 
 ## Examples
 
-In Codex, invoke a skill with `$` followed by its name:
+In a compatible agent, ask it to use a role skill by name. Exact invocation syntax depends on the agent:
 
 ```text
-$cos-designer Design a mobile checkout flow with states and accessibility checks.
+Use the cos-designer skill to design a mobile checkout flow with states and accessibility checks.
 
-$cos-coder Fix duplicate form submissions in this repository and run the relevant tests.
+Use the cos-coder skill to fix duplicate form submissions in this repository and run the relevant tests.
 
-$cosplay Help me define a coffee-shop inventory and waste role through conversation.
+Use the cosplay skill to help me define a coffee-shop inventory and waste role through conversation.
 
-$cosplay Review this product launch from product, design, engineering, sales, and support perspectives. Identify trade-offs and next steps.
+Use the cosplay skill to review this product launch from product, design, engineering, sales, and support perspectives. Identify trade-offs and next steps.
 
-$cos-designer Design the checkout flow, ask $cos-coder to check implementation constraints, and send any unclear business rules to $cos-product.
+Use the cos-designer skill to design the checkout flow, check implementation constraints from the cos-coder perspective, and send unclear business rules to cos-product.
 ```
+
+In Codex, you can also invoke a skill explicitly with `$`, for example `$cos-designer Design a mobile checkout flow.`
 
 ## How roles call each other
 
