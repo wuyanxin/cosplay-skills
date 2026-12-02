@@ -97,3 +97,7 @@ These are **simulated walkthroughs**, with fictional inputs and illustrative out
 | [`$cos-recruiter`](skills/cos-recruiter/SKILL.md) | Recruiting Specialist | Job descriptions, interviews, scorecards, and candidate assessment. |
 | [`$cos-legal`](skills/cos-legal/SKILL.md) | Legal and Compliance Analyst | Contract review, privacy mapping, legal research, and revision drafts. |
 | [`$cos-procurement`](skills/cos-procurement/SKILL.md) | Procurement Specialist | Sourcing, quote comparison, vendor selection, and supplier evaluation. |
+
+## License
+
+[MIT License](LICENSE).

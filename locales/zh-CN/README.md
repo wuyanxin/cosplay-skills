@@ -96,4 +96,8 @@ $cos-designer 设计结账流程，请 $cos-coder 检查实现约束，并把不
 | [`$cos-legal`](skills/cos-legal/SKILL.md) | 法务与合规分析助手 | 合同审阅、隐私合规梳理、法律研究和修订草稿。 |
 | [`$cos-procurement`](skills/cos-procurement/SKILL.md) | 采购与供应商管理专员 | 询价、供应商比较、选择和履约评估。 |
 
+## 许可证
+
+本项目采用 [MIT 许可证](../../LICENSE)。
+
 [返回英文首页](../../README.md)。
