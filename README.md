@@ -1,6 +1,10 @@
 # Cosplay Skills
 
-Cosplay Skills helps AI examine a problem through different professional perspectives, such as product, design, engineering, sales, and operations. Use one role for a focused task, or `$cosplay` to bring several viewpoints together, expose trade-offs, and plan next steps. Roles can find available peers, request work, and report issues across responsibilities. The collection includes 28 role skills and one role studio. English is the default; a Chinese edition is available.
+Cosplay is a **lightweight multi-agent approach**: AI switches between professional perspectives, applying each role's working methods to complete a shared task. Product, design, engineering, sales, and operations roles **can call each other** to request work, return results, and send problems back for a decision.
+
+Use one professional perspective for a focused task, or `$cosplay` to define a custom role and organize collaboration. Skills store each role’s focus, working methods, and responsibilities so they can be reused. The collection includes 28 professional roles and one role studio. English is the default; a Chinese edition is available.
+
+By default, collaboration happens through sequential switches between role perspectives in one conversation, sharing its context and artifacts. This lightweight multi-agent approach needs no separate orchestration service. Independent parallel agents require an explicit user request and support from the host; switching roles alone does not create them.
 
 ## Install
 
@@ -38,11 +42,33 @@ $cosplay Review this product launch from product, design, engineering, sales, an
 $cos-designer Design the checkout flow, ask $cos-coder to check implementation constraints, and send any unclear business rules to $cos-product.
 ```
 
+## How roles call each other
+
+Start with the role responsible for the result. You do not need to route every step through `$cosplay`.
+
+1. The accountable role discovers available `cos-*` skills and reads the receiving role's `SKILL.md`.
+2. It passes a scoped request: goal, inputs, evidence and assumptions, constraints, expected output, and acceptance.
+3. The receiving role returns its work, asks for missing information, or sends feedback to the relevant role. For example, a designer can ask a coder about feasibility; the coder can return an unclear business rule to product.
+4. The accountable role integrates the results and tracks unresolved decisions. If a skill or tool is unavailable, it reports the gap and provides a usable handoff or draft.
+
+Here, a “call” means the assistant switches to another professional perspective and applies the working methods recorded in that role’s skill using this handoff protocol. Execution uses the host's available tools and existing user authorization. See the [request and feedback format](skills/cosplay/references/enterprise-workflows.md#role-requests-and-feedback).
+
+## Realistic usage scenarios
+
+These are **simulated walkthroughs**, with fictional inputs and illustrative outputs. Each includes a copyable prompt, role calls, feedback, and acceptance checks; they are not customer case studies or executed production work.
+
+| Situation | Starting role | What the walkthrough produces |
+| --- | --- | --- |
+| [Turn a customer export request into an MVP](skills/cosplay/references/usage-scenarios.md#feature-mvp) | `$cos-product` | Scope, interface states, technical feedback, and acceptance cases |
+| [Investigate trial users abandoning an import](skills/cosplay/references/usage-scenarios.md#trial-activation) | `$cos-growth` | Corrected funnel definitions and a measurable experiment draft |
+| [Prepare a B2B pilot without overpromising](skills/cosplay/references/usage-scenarios.md#b2b-pilot) | `$cos-sales` | Capability matrix, POC scope, and a customer reply draft |
+| [Create a coffee-shop inventory role](skills/cosplay/references/usage-scenarios.md#coffee-inventory) | `$cosplay`, then a custom role | Role definition, stock reconciliation, and supplier constraints |
+
 ## Built-in roles
 
 | Skill | Role | Use it for |
 | --- | --- | --- |
-| [`$cosplay`](skills/cosplay/SKILL.md) | Role Studio | Define custom domain roles through conversation and organize cross-role work. |
+| [`$cosplay`](skills/cosplay/SKILL.md) | Role Studio | Define professional perspectives and working methods through conversation, and coordinate role collaboration. |
 | [`$cos-ceo`](skills/cos-ceo/SKILL.md) | Chief Executive | Company direction, priorities, resource choices, and business reviews. |
 | [`$cos-strategy`](skills/cos-strategy/SKILL.md) | Strategy Analyst | Market opportunities, competitors, business models, and strategic options. |
 | [`$cos-pm`](skills/cos-pm/SKILL.md) | Delivery Project Manager | Project plans, milestones, dependencies, risks, and delivery changes. |

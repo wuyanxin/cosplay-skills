@@ -1,6 +1,8 @@
-# Virtual-company workflows
+# Collaboration across professional perspectives
 
-These are handoff patterns, not an automation engine. Select only the roles needed for the current task. Multiple role perspectives in one conversation do not count as independent evidence, and a human may own any stage.
+Use these workflows to switch between professional perspectives, apply each role's working methods, and integrate their results into a shared task. Select only the roles needed and assign one accountable owner for the outcome. These handoff patterns do not run an automation engine. Multiple role perspectives in one conversation do not count as independent evidence, and a human may own any stage.
+
+For worked examples of lightweight multi-agent collaboration, read the [simulated usage scenarios](usage-scenarios.md): an export MVP, trial activation, a B2B pilot, and a custom coffee-shop role. Each shows requests, feedback, and a consolidated result.
 
 ## Opportunity to product launch
 

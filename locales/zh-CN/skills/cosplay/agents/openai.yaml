@@ -1,4 +1,4 @@
 interface:
   display_name: "cosplay · 角色工坊"
-  short_description: "通过多轮对话定义专业角色，生成独立技能并组织虚拟企业工作流程"
-  default_prompt: "请使用 $cosplay，通过多轮对话帮我定义一个适合实际工作的专业角色，并生成独立技能。"
+  short_description: "定义职业角色的视角与工作方法，保存为可复用技能并组织角色协作"
+  default_prompt: "请使用 $cosplay，帮我定义职业角色的视角与工作方法，保存为可复用技能，并按任务需要组织其他角色协作。"

@@ -1,5 +1,7 @@
 # Custom role specification
 
+A custom role defines a professional perspective and a way of working: what to focus on, how to judge evidence and tradeoffs, and what to deliver. The skill files preserve these choices for reuse and collaboration with other roles.
+
 `create_role.py` uses only Python 3's standard library. It requires all fields below and rejects unknown fields, unsafe names, empty values, and existing targets.
 
 | Field | Type | Meaning |

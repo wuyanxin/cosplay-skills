@@ -1,6 +1,6 @@
 # Role interview and state
 
-Ask in order of information value, not as a fixed form.
+Start with the professional perspective the user needs: what the role should notice, how it should make decisions, and how it should work and communicate. Ask in order of information value, not as a fixed form.
 
 | Topic | Learn | Useful question | Reasonable default |
 | --- | --- | --- | --- |

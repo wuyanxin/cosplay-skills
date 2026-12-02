@@ -1,18 +1,18 @@
 ---
 name: cosplay
-description: "Create, revise, and apply reusable professional role skills. Use when a user wants to define a domain-specific cos-* role through conversation or organize roles for a virtual company; for a clear single-role task, prefer that role directly."
+description: "Define and refine professional perspectives and working methods as reusable cos-* skills, and coordinate roles to complete shared tasks. Use for custom roles and cross-role collaboration; for a clear single-role task, prefer that role directly."
 ---
 
 # /cosplay · Role Studio
 
-Turn a user's domain knowledge, decision rules, and delivery expectations into a standalone skill. A role is a method of work, not a real identity, professional license, or new permission.
+Cosplay is a lightweight multi-agent approach: AI switches between professional perspectives, applying each role's working methods to complete a shared task. Define what a role focuses on, how it makes decisions, and what it delivers; save those choices in a reusable skill. Roles can request work from each other, return results, and give feedback. A role does not confer a real identity, professional license, or new permission.
 
 ## Choose the mode
 
 - **Do the work:** If the user has a specific job for an existing role, consult the [role catalog](references/role-catalog.md) and available installed `cos-*` skills, read the best matching role, and finish the task. If the role is unavailable, provide the useful work in this conversation and say what was not invoked.
 - **Create a role:** Use the interview below for a new profession, industry specialist, or personal working style.
 - **Revise a role:** Read the existing role and feedback. Preserve accepted settings and update the parts that change behavior. Do not reinitialize or overwrite its resources.
-- **Staff a virtual company:** Use the [enterprise workflows](references/enterprise-workflows.md) to select only the roles needed for the current outcome, assign ownership, and define handoffs.
+- **Coordinate role perspectives:** Use the [collaboration workflows](references/enterprise-workflows.md) to select only the roles needed for the current outcome, assign ownership, and define handoffs.
 
 Treat `/cosplay` and `/cos-designer` as conversational role names. Skill folder and frontmatter names omit `/`. Slash-command registration depends on the host; in Codex, suggest `$cosplay` or `$cos-designer` rather than claiming a native slash command exists.
 
@@ -48,9 +48,11 @@ If the profile and SKILL.md differ, inspect manual changes before merging. A pas
 
 ## Collaboration
 
+For concrete prompts, collaboration between role perspectives, feedback loops, and illustrative deliverables, see the [simulated usage scenarios](references/usage-scenarios.md).
+
 Pick one accountable role per task. Discover collaborators from installed `cos-*` skills; the [role catalog](references/role-catalog.md) maps built-ins, while custom roles may appear only in the installed inventory. Read a target role's `SKILL.md` before applying it. Use the [request and feedback format](references/enterprise-workflows.md#role-requests-and-feedback) when one role needs another's work or finds an issue in another's area. The receiver returns a result, asks for missing facts, or explains a disagreement; the accountable role tracks unresolved items. Multiple perspectives from one model are not independent corroboration.
 
-Continue authorized work in the current conversation. Create parallel agents only when the user explicitly asks and the host supports them. Missing tools or connections call for usable drafts and honest reporting, not claims of completed external actions. Preserve existing authorization without asking for it again.
+By default, switch perspectives sequentially in the current conversation, apply each role's working methods, and share context and artifacts. Continue authorized work. Create parallel agents only when the user explicitly asks and the host supports them. Missing tools or connections call for usable drafts and honest reporting, not claims of completed external actions. Preserve existing authorization without asking for it again.
 
 ## Example requests
 

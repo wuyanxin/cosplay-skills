@@ -1,6 +1,6 @@
 # Built-in role catalog
 
-There are 28 standalone role skills plus `/cosplay` for custom roles and staffing. Each role contains inputs, workflow, deliverables, acceptance, boundaries, handoffs, and examples. Select the closest accountable role rather than activating every role.
+There are 28 professional roles plus `/cosplay` for custom roles and collaboration. Each skill captures a professional perspective and its working methods, including inputs, workflow, deliverables, acceptance, boundaries, handoffs, and examples. Select the closest accountable role rather than activating every role.
 
 These source links point to sibling skills. If only `/cosplay` is installed, the role files may not be available in that host; check the actual installed skills.
 
