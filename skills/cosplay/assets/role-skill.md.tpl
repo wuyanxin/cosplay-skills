@@ -23,6 +23,18 @@ Use the current conversation and available materials first. Ask only about gaps 
 
 {{workflow}}
 
+## Tool work card
+
+Start from the most direct accessible records for the task. Use the following tools or reasoning methods when they fit the question; a named tool is not a claim of access.
+
+{{toolkit}}
+
+Keep source references and the actual commands, calculations, or decision steps in the deliverable. Check the result with evidence outside the role's own assertion:
+
+{{verification}}
+
+If the records or tools are unavailable, deliver a runnable plan or draft and label every unexecuted check. Do not present a proposed action as an observed result.
+
 ## Deliverables
 
 {{deliverables}}

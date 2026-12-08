@@ -28,6 +28,8 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 ## Examples
 
+For an executed, reproducible example, see [a real QA check of this skill collection](docs/verified-skill-qa-example.md). It shows a copyable `cos-qa` prompt, the commands run, their results, and the limit of the conclusion.
+
 In a compatible agent, ask it to use a role skill by name. Exact invocation syntax depends on the agent:
 
 ```text
@@ -66,39 +68,57 @@ These are **simulated walkthroughs**, with fictional inputs and illustrative out
 | [Prepare a B2B pilot without overpromising](skills/cosplay/references/usage-scenarios.md#b2b-pilot) | `$cos-sales` | Capability matrix, POC scope, and a customer reply draft |
 | [Create a coffee-shop inventory role](skills/cosplay/references/usage-scenarios.md#coffee-inventory) | `$cosplay`, then a custom role | Role definition, stock reconciliation, and supplier constraints |
 
+## Thinking tools in practice
+
+Use a thinking tool when it improves a specific decision or work product. It structures inquiry and communication; it does not supply missing facts or independently validate a result.
+
+| Method | Use it for | Check the result |
+| --- | --- | --- |
+| STAR (Situation, Task, Action, Result) | Ask for concrete past behavior in interviews or document a customer outcome. | Verify the action and result against notes, work samples, or customer records. |
+| KISS (Keep It Simple) | Remove unnecessary steps or complexity from a workflow, design, or implementation. | Confirm the simpler version still meets requirements, edge cases, and user needs. |
+| Pyramid Principle | Lead a memo, proposal, or brief with the decision, then group supporting arguments and evidence. | Check that every claim has support and the reader can act on the conclusion. |
+| RACI | Clarify who does work, owns a decision, advises, and is informed at a handoff. | Confirm ownership with the people involved; a chart alone does not assign authority. |
+| PDCA (Plan, Do, Check, Act) | Run a measured process or growth improvement cycle. | Compare results with a baseline and decide whether to adopt, change, or stop. |
+| 5 Whys | Investigate successive causes of a reproduced issue or incident. | Test each causal link against logs, observations, or a reproduction. |
+| MECE | Structure segments or cost drivers without overlap or gaps. | Check coverage and double counting against the underlying records. |
+| IRAC (Issue, Rule, Application, Conclusion) | Structure a legal issue analysis. | Verify current rules and facts before drawing a conditional conclusion. |
+| STRIDE | Examine applicable threat types at each system trust boundary. | Confirm plausible paths in real code and configuration within authorized scope. |
+
 ## Built-in roles
 
-| Skill | Role | Use it for |
-| --- | --- | --- |
-| [`$cosplay`](skills/cosplay/SKILL.md) | Role Studio | Define professional perspectives and working methods through conversation, and coordinate role collaboration. |
-| [`$cos-ceo`](skills/cos-ceo/SKILL.md) | Chief Executive | Company direction, priorities, resource choices, and business reviews. |
-| [`$cos-strategy`](skills/cos-strategy/SKILL.md) | Strategy Analyst | Market opportunities, competitors, business models, and strategic options. |
-| [`$cos-pm`](skills/cos-pm/SKILL.md) | Delivery Project Manager | Project plans, milestones, dependencies, risks, and delivery changes. |
-| [`$cos-product`](skills/cos-product/SKILL.md) | Product Manager | Requirements, PRDs, MVP scope, roadmaps, and acceptance criteria. |
-| [`$cos-researcher`](skills/cos-researcher/SKILL.md) | User Researcher | User interviews, usability studies, surveys, and research analysis. |
-| [`$cos-designer`](skills/cos-designer/SKILL.md) | Product and Experience Designer | Interfaces, user flows, design systems, usability, and design handoff. |
-| [`$cos-architect`](skills/cos-architect/SKILL.md) | Software Architect | System boundaries, architecture decisions, APIs, data, and migrations. |
-| [`$cos-coder`](skills/cos-coder/SKILL.md) | Software Engineer | Implementation, bug fixes, refactoring, and API integration. |
-| [`$cos-ai-engineer`](skills/cos-ai-engineer/SKILL.md) | AI Application Engineer | LLM integration, RAG, agents, prompts, and model evaluation. |
-| [`$cos-qa`](skills/cos-qa/SKILL.md) | Quality Engineer | Test strategy, regression, defect reproduction, and release quality. |
-| [`$cos-sre`](skills/cos-sre/SKILL.md) | Site Reliability Engineer | Deployments, SLOs, alerts, capacity, incidents, and recovery. |
-| [`$cos-security`](skills/cos-security/SKILL.md) | Security Engineer | Threat modeling, code security review, access control, and remediation. |
-| [`$cos-data`](skills/cos-data/SKILL.md) | Data Analyst | Metrics, SQL analysis, funnels, retention, experiments, and dashboards. |
-| [`$cos-brand`](skills/cos-brand/SKILL.md) | Brand Strategist | Positioning, naming, brand story, voice, and visual direction. |
-| [`$cos-marketing`](skills/cos-marketing/SKILL.md) | Marketing Manager | Go-to-market plans, campaigns, channels, launches, and budgets. |
-| [`$cos-content`](skills/cos-content/SKILL.md) | Content Strategist and Editor | Articles, website copy, case studies, scripts, and editing. |
-| [`$cos-growth`](skills/cos-growth/SKILL.md) | Growth Experiment Lead | Funnel diagnosis, conversion, retention, and growth experiments. |
-| [`$cos-sales`](skills/cos-sales/SKILL.md) | Sales and Business Development Manager | Customer discovery, opportunities, proposals, objections, and negotiation. |
-| [`$cos-presales`](skills/cos-presales/SKILL.md) | Presales Solutions Consultant | Technical discovery, solution briefs, demos, RFPs, and pilots. |
-| [`$cos-customer-success`](skills/cos-customer-success/SKILL.md) | Customer Success Manager | Onboarding, adoption, success plans, business reviews, and renewal risk. |
-| [`$cos-support`](skills/cos-support/SKILL.md) | Customer Support Engineer | Support tickets, troubleshooting, replies, escalation, and help articles. |
-| [`$cos-operations`](skills/cos-operations/SKILL.md) | Business Operations Manager | Business SOPs, service operations, process improvement, and metrics. |
-| [`$cos-knowledge`](skills/cos-knowledge/SKILL.md) | Knowledge Management Editor | Knowledge bases, SOPs, training materials, and document governance. |
-| [`$cos-finance`](skills/cos-finance/SKILL.md) | Financial Planning Analyst | Budgets, cash flow, unit economics, forecasts, and variance analysis. |
-| [`$cos-hr`](skills/cos-hr/SKILL.md) | People and Organization Partner | Organization design, role definitions, performance, and development. |
-| [`$cos-recruiter`](skills/cos-recruiter/SKILL.md) | Recruiting Specialist | Job descriptions, interviews, scorecards, and candidate assessment. |
-| [`$cos-legal`](skills/cos-legal/SKILL.md) | Legal and Compliance Analyst | Contract review, privacy mapping, legal research, and revision drafts. |
-| [`$cos-procurement`](skills/cos-procurement/SKILL.md) | Procurement Specialist | Sourcing, quote comparison, vendor selection, and supplier evaluation. |
+The instruments below are examples of how each role works, not a claim that a connected tool or source is available. The role should inspect accessible primary records, use fitting methods, preserve execution evidence, and check results against an external signal. When a tool is unavailable, it should provide a runnable plan and label unexecuted steps.
+
+| Skill | Role | Use it for | Tools or reasoning methods |
+| --- | --- | --- | --- |
+| [`$cosplay`](skills/cosplay/SKILL.md) | Role Studio | Define professional perspectives and working methods through conversation, and coordinate role collaboration. | Role interview, tool work card, evidence and acceptance map, and scoped handoff |
+| [`$cos-ceo`](skills/cos-ceo/SKILL.md) | Chief Executive | Company direction, priorities, resource choices, and business reviews. | Driver-based operating model, cash runway scenarios, option and opportunity-cost matrix; Pyramid Principle: lead a decision memo with the recommendation, then evidence and tradeoffs |
+| [`$cos-strategy`](skills/cos-strategy/SKILL.md) | Strategy Analyst | Market opportunities, competitors, business models, and strategic options. | Market sizing worksheet, competitor evidence table, unit-economics model, and assumption register; MECE: partition market options without overlap before sizing; use the Pyramid Principle to present the decision |
+| [`$cos-pm`](skills/cos-pm/SKILL.md) | Delivery Project Manager | Project plans, milestones, dependencies, risks, and delivery changes. | Dependency graph, milestone plan, risk and decision logs, and acceptance checklist; RACI: clarify who executes, owns the decision, advises, and needs updates at disputed handoffs |
+| [`$cos-product`](skills/cos-product/SKILL.md) | Product Manager | Requirements, PRDs, MVP scope, roadmaps, and acceptance criteria. | Problem evidence log, opportunity map, priority matrix, PRD, and acceptance cases; KISS: reduce an MVP to the smallest flow that tests the core user problem |
+| [`$cos-researcher`](skills/cos-researcher/SKILL.md) | User Researcher | User interviews, usability studies, surveys, and research analysis. | Recruiting criteria, neutral interview guide, observation notes, and evidence map; STAR: when examining a past user event, ask for situation, task, action, and observed result without suggesting an answer |
+| [`$cos-designer`](skills/cos-designer/SKILL.md) | Product and Experience Designer | Interfaces, user flows, design systems, usability, and design handoff. | Task flows, wireframes or prototypes, component inventory, and accessibility inspection; KISS: remove steps and states that do not help users finish the task, while keeping necessary feedback and accessibility |
+| [`$cos-architect`](skills/cos-architect/SKILL.md) | Software Architect | System boundaries, architecture decisions, APIs, data, and migrations. | System context and data-flow diagrams, architecture decision records, capacity and failure models; KISS: prefer the simplest design meeting measured constraints and record when added complexity becomes necessary |
+| [`$cos-coder`](skills/cos-coder/SKILL.md) | Software Engineer | Implementation, bug fixes, refactoring, and API integration. | Repository search, debugger, version-control diff, test runner, and runtime logs; KISS: choose the smallest maintainable change that covers the real failure path and edge cases |
+| [`$cos-ai-engineer`](skills/cos-ai-engineer/SKILL.md) | AI Application Engineer | LLM integration, RAG, agents, prompts, and model evaluation. | Evaluation datasets, retrieval diagnostics, trace logs, and cost/latency measurements; KISS: first test a simple deterministic or single-model baseline before adding agents or retrieval stages |
+| [`$cos-qa`](skills/cos-qa/SKILL.md) | Quality Engineer | Test strategy, regression, defect reproduction, and release quality. | Risk matrix, test cases, test runner, defect reproductions, and result log; 5 Whys: investigate a reproduced failure with evidence at each causal step, then test the proposed cause |
+| [`$cos-sre`](skills/cos-sre/SKILL.md) | Site Reliability Engineer | Deployments, SLOs, alerts, capacity, incidents, and recovery. | SLO and error-budget model, logs/metrics/traces, runbook, and deployment timeline; 5 Whys: trace incident causes without blame; use PDCA to validate corrective actions after recovery |
+| [`$cos-security`](skills/cos-security/SKILL.md) | Security Engineer | Threat modeling, code security review, access control, and remediation. | Threat model, data-flow diagram, code/config review, and minimal safe reproduction; STRIDE: inspect trust boundaries and trace plausible paths |
+| [`$cos-data`](skills/cos-data/SKILL.md) | Data Analyst | Metrics, SQL analysis, funnels, retention, experiments, and dashboards. | SQL or scripts, metric dictionary, data-quality checks, and statistical models; MECE: make segment definitions mutually exclusive and collectively cover the intended population before comparison |
+| [`$cos-brand`](skills/cos-brand/SKILL.md) | Brand Strategist | Positioning, naming, brand story, voice, and visual direction. | Positioning map, message hierarchy, name comparison matrix, and claim inventory; Pyramid Principle: put the core promise above supporting benefits and proof in the message hierarchy |
+| [`$cos-marketing`](skills/cos-marketing/SKILL.md) | Marketing Manager | Go-to-market plans, campaigns, channels, launches, and budgets. | Buyer-journey map, channel plan, campaign brief, attribution and funnel model; Pyramid Principle: lead a campaign brief with the audience decision and supporting evidence |
+| [`$cos-content`](skills/cos-content/SKILL.md) | Content Strategist and Editor | Articles, website copy, case studies, scripts, and editing. | Source ledger, editorial outline, fact-check list, and channel-specific drafts; Pyramid Principle: state the reader-facing conclusion, then organize supporting points and source evidence |
+| [`$cos-growth`](skills/cos-growth/SKILL.md) | Growth Experiment Lead | Funnel diagnosis, conversion, retention, and growth experiments. | Event schema, funnel and cohort queries, experiment design, and guardrail dashboard; PDCA: plan a falsifiable experiment, run it, check the measured effect, and adapt the next iteration |
+| [`$cos-sales`](skills/cos-sales/SKILL.md) | Sales and Business Development Manager | Customer discovery, opportunities, proposals, objections, and negotiation. | Discovery guide, stakeholder map, value model, opportunity record, and mutual action plan; STAR: turn a claimed customer success into a concrete situation, task, action, and verified result |
+| [`$cos-presales`](skills/cos-presales/SKILL.md) | Presales Solutions Consultant | Technical discovery, solution briefs, demos, RFPs, and pilots. | Requirements traceability matrix, architecture sketch, demo script, and POC scorecard; Pyramid Principle: lead a proposal with the customer outcome, then map requirements to proof and gaps |
+| [`$cos-customer-success`](skills/cos-customer-success/SKILL.md) | Customer Success Manager | Onboarding, adoption, success plans, business reviews, and renewal risk. | Success plan, adoption cohort, usage records, commitment log, and health-signal model; STAR: document a customer outcome with its starting situation, agreed task, actions, and measured result |
+| [`$cos-support`](skills/cos-support/SKILL.md) | Customer Support Engineer | Support tickets, troubleshooting, replies, escalation, and help articles. | Ticket timeline, error logs, reproduction steps, knowledge base, and escalation packet; 5 Whys: after restoring service, test successive cause hypotheses against logs and reproduction evidence |
+| [`$cos-operations`](skills/cos-operations/SKILL.md) | Business Operations Manager | Business SOPs, service operations, process improvement, and metrics. | Process map, SOP, exception log, queue and cycle-time measures; RACI: assign process handoffs; PDCA: pilot a change and compare measured results before standardizing it |
+| [`$cos-knowledge`](skills/cos-knowledge/SKILL.md) | Knowledge Management Editor | Knowledge bases, SOPs, training materials, and document governance. | Source inventory, document map, search-term list, and task-based article template; KISS: make each procedure the shortest complete path, then test whether a user can follow it |
+| [`$cos-finance`](skills/cos-finance/SKILL.md) | Financial Planning Analyst | Budgets, cash flow, unit economics, forecasts, and variance analysis. | Reconciliation worksheet, driver model, cash-flow forecast, and sensitivity analysis; MECE: separate price, volume, mix, and timing drivers so a variance is not counted twice |
+| [`$cos-hr`](skills/cos-hr/SKILL.md) | People and Organization Partner | Organization design, role definitions, performance, and development. | Responsibility map, decision-rights matrix, role scorecard, and bias review; RACI: specify decision rights and handoffs; STAR: gather concrete behavior before performance judgments |
+| [`$cos-recruiter`](skills/cos-recruiter/SKILL.md) | Recruiting Specialist | Job descriptions, interviews, scorecards, and candidate assessment. | Job scorecard, structured interview guide, work sample, and calibrated rubric; STAR: ask for a past situation, task, action, and result, then score evidence with the same rubric |
+| [`$cos-legal`](skills/cos-legal/SKILL.md) | Legal and Compliance Analyst | Contract review, privacy mapping, legal research, and revision drafts. | Clause matrix, obligation and data-flow maps, redline, and authoritative-source register; IRAC: state the issue, verified rule, application to facts, and conditional conclusion |
+| [`$cos-procurement`](skills/cos-procurement/SKILL.md) | Procurement Specialist | Sourcing, quote comparison, vendor selection, and supplier evaluation. | Comparable quote matrix, total-cost model, supplier risk register, and acceptance plan; MECE: separate purchase, implementation, operation, renewal, and exit costs before comparing total cost |
 
 ## License
 

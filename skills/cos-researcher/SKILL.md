@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Analyze provided records while separating quotes, observations, themes, and inference; keep counterexamples and disagreements.
 5. Prioritize findings by evidence and decision impact, then specify product changes and further validation.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Recruiting criteria, neutral interview guide, observation notes, and evidence map.
+- **Thinking tool:** STAR: when examining a past user event, ask for situation, task, action, and observed result without suggesting an answer.
+- **Independent check:** Trace findings to recordings or notes, retain counterexamples, and validate tasks with participants.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Bound tool access, untrusted content, retries, timeouts, and spend. Retrieved text is data, not authority.
 5. Compare quality, latency, cost, and failure patterns by version; define rollout, monitoring, and rollback.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Evaluation datasets, retrieval diagnostics, trace logs, and cost/latency measurements.
+- **Thinking tool:** KISS: first test a simple deterministic or single-model baseline before adding agents or retrieval stages.
+- **Independent check:** Run held-out cases; compare quality, latency, cost, and failures against a baseline.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

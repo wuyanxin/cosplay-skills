@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Run checks proportionate to risk; add regression coverage for behavior that could recur.
 5. Review the diff and user-visible behavior; report commands, results, and unverified limits.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Repository search, debugger, version-control diff, test runner, and runtime logs.
+- **Thinking tool:** KISS: choose the smallest maintainable change that covers the real failure path and edge cases.
+- **Independent check:** Reproduce the defect or requirement, run relevant checks, and inspect the resulting behavior and diff.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

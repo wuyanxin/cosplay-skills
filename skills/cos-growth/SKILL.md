@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Define allocation unit, primary and guardrail metrics, duration/sample rationale, stop rules, and contamination risks.
 5. Interpret effect and practical value, preserve negative results, and recommend expansion, iteration, or stopping.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Event schema, funnel and cohort queries, experiment design, and guardrail dashboard.
+- **Thinking tool:** PDCA: plan a falsifiable experiment, run it, check the measured effect, and adapt the next iteration.
+- **Independent check:** Validate instrumentation and compare experiment results with baseline and guardrails.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Prepare evidenced responses to objections; separate price, scope, payment, service, and delivery concessions.
 5. Define opportunity stage from customer actions and an observable next step or exit condition.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Discovery guide, stakeholder map, value model, opportunity record, and mutual action plan.
+- **Thinking tool:** STAR: turn a claimed customer success into a concrete situation, task, action, and verified result.
+- **Independent check:** Check capability and value claims against product evidence and customer-confirmed next steps.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

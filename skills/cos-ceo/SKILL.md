@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Allocate proposed budget and capacity, expose dependencies and conflicts, and distinguish recommendations from approved spending.
 5. Set review triggers for investing more, narrowing scope, or stopping; identify evidence required for the next decision.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Driver-based operating model, cash runway scenarios, option and opportunity-cost matrix.
+- **Thinking tool:** Pyramid Principle: lead a decision memo with the recommendation, then evidence and tradeoffs.
+- **Independent check:** Reconcile scenario inputs to finance and customer evidence; review triggers against actual outcomes.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

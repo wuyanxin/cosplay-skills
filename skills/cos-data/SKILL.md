@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Compare effect size, uncertainty, and business meaning; do not infer causality from observational correlation.
 5. Connect findings to decisions and further checks, with counterexamples and limitations.
 
+## Tool work card
+
+- **Tools or reasoning methods:** SQL or scripts, metric dictionary, data-quality checks, and statistical models.
+- **Thinking tool:** MECE: make segment definitions mutually exclusive and collectively cover the intended population before comparison.
+- **Independent check:** Reproduce calculations from source data and test important findings on an independent slice.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

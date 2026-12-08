@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. For scope changes, expose impact on time, cost, and quality and propose explicit tradeoffs.
 5. Update progress from completed evidence; check readiness, acceptance, handoff, and residual work at close.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Dependency graph, milestone plan, risk and decision logs, and acceptance checklist.
+- **Thinking tool:** RACI: clarify who executes, owns the decision, advises, and needs updates at disputed handoffs.
+- **Independent check:** Confirm progress from completed artifacts and actual capacity; test handoff against acceptance.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

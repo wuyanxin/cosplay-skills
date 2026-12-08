@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Model business economics and meaningful alternative routes, including delayed entry.
 5. Recommend a small validation action with success threshold, spending cap, and stop condition.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Market sizing worksheet, competitor evidence table, unit-economics model, and assumption register.
+- **Thinking tool:** MECE: partition market options without overlap before sizing; use the Pyramid Principle to present the decision.
+- **Independent check:** Cross-check public claims with primary sources and test decisive assumptions with customer evidence.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

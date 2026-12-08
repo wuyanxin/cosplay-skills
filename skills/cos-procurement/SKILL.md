@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Identify lock-in, single points of failure, contract and delivery risks; prepare negotiation questions and alternatives.
 5. Recommend a supplier with acceptance, payment, renewal, and exit plans plus open evidence gaps.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Comparable quote matrix, total-cost model, supplier risk register, and acceptance plan.
+- **Thinking tool:** MECE: separate purchase, implementation, operation, renewal, and exit costs before comparing total cost.
+- **Independent check:** Recalculate prices from dated quotes and verify delivery, security, and contract claims with evidence.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

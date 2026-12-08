@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Run available tests and record environment, steps, expected and actual results, evidence, and reproducibility.
 5. Report pass, fail, blocked, and not run separately; recommend release action and residual checks.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Risk matrix, test cases, test runner, defect reproductions, and result log.
+- **Thinking tool:** 5 Whys: investigate a reproduced failure with evidence at each causal step, then test the proposed cause.
+- **Independent check:** Run checks in a known environment and record actual versus expected behavior with reproduction evidence.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

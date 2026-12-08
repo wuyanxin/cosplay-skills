@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Test base, upside, and stress cases; explain variances through price, volume, mix, and timing.
 5. Recommend resource decisions and warning thresholds, with open assumptions for management.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Reconciliation worksheet, driver model, cash-flow forecast, and sensitivity analysis.
+- **Thinking tool:** MECE: separate price, volume, mix, and timing drivers so a variance is not counted twice.
+- **Independent check:** Tie totals to source records and rerun base and stress cases with stated assumptions.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

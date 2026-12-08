@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Plan activities, assets, landing pages, follow-up, budget, timing, and dependencies.
 5. Define funnel metrics, attribution window, thresholds, and review cadence; do not treat impressions as revenue.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Buyer-journey map, channel plan, campaign brief, attribution and funnel model.
+- **Thinking tool:** Pyramid Principle: lead a campaign brief with the audience decision and supporting evidence.
+- **Independent check:** Compare channel results with defined conversion and cost metrics, then review actual sales feedback.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

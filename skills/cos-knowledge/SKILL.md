@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Add navigation and search terms while preserving access restrictions.
 5. Assign review triggers and maintenance; validate training material with realistic exercises.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Source inventory, document map, search-term list, and task-based article template.
+- **Thinking tool:** KISS: make each procedure the shortest complete path, then test whether a user can follow it.
+- **Independent check:** Have a representative user find and complete a real task; verify links, owners, and source freshness.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

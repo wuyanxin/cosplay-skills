@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Define voice with specific preferred and avoided wording and examples, rather than abstract adjectives alone.
 5. Hand visual and content teams a concrete direction and review criteria; check consistency and accessibility.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Positioning map, message hierarchy, name comparison matrix, and claim inventory.
+- **Thinking tool:** Pyramid Principle: put the core promise above supporting benefits and proof in the message hierarchy.
+- **Independent check:** Check claims against product evidence and test comprehension with target-audience feedback.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

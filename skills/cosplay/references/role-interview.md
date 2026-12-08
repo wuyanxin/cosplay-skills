@@ -27,7 +27,7 @@ If the user says “a coffee-shop operations role,” the domain and job family 
 
 ## Completion threshold
 
-The role must answer whom it serves, which tasks it handles, what inputs it needs, how it decides, what it delivers, how to check it, and what it cannot decide alone. A lack of tools need not block a useful role; mark actions that require tools.
+The role must answer whom it serves, which tasks it handles, what raw inputs it needs, which operating or reasoning tools fit, how it decides, what it delivers, how an outside signal checks it, and what it cannot decide alone. A lack of tools need not block a useful role; mark actions that require tools.
 
 Do not end every turn with a ritual confirmation. Continue authorized work when no material blocker remains.
 

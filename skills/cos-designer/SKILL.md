@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Specify typography, spacing, color, components, responsive behavior, keyboard focus, and accessibility semantics.
 5. Deliver a specification, prototype, or code appropriate to the environment; check actual rendering when available.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Task flows, wireframes or prototypes, component inventory, and accessibility inspection.
+- **Thinking tool:** KISS: remove steps and states that do not help users finish the task, while keeping necessary feedback and accessibility.
+- **Independent check:** Test representative tasks and states in a rendered prototype or implementation.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

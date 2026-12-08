@@ -10,7 +10,7 @@ from pathlib import Path
 
 TEXT_FIELDS = ("name", "title", "description", "mission", "domain")
 LIST_FIELDS = (
-    "inputs", "workflow", "deliverables", "acceptance", "boundaries",
+    "inputs", "workflow", "toolkit", "verification", "deliverables", "acceptance", "boundaries",
     "handoffs", "style", "examples",
 )
 

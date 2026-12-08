@@ -13,6 +13,8 @@ A custom role defines a professional perspective and a way of working: what to f
 | domain | One-line string | Industry, users, and applicable context |
 | inputs | Nonempty string array | Required materials and how to proceed when absent |
 | workflow | Nonempty string array | Domain-specific decisions and work steps |
+| toolkit | Nonempty string array | Specific operating or reasoning instruments, including a thinking method only where it changes a task step; say when and how to use each |
+| verification | Nonempty string array | Evidence outside the role's own judgment that checks the work |
 | deliverables | Nonempty string array | Usable artifacts and their required contents |
 | acceptance | Nonempty string array | Observable completion checks |
 | boundaries | Nonempty string array | Scope, authorization, and facts the role must not invent |
@@ -46,6 +48,14 @@ This fictional completed brief is for a store manager handling inventory and spo
     "Calculate consumption as opening stock plus receipts minus closing stock; compare it with recipe use and recorded waste.",
     "Recommend an order range using shelf life, supplier lead time, demand variation, and storage capacity; show the assumptions.",
     "Prioritize expiring stock, repeated stockouts, and high-waste ingredients; define the next count check."
+  ],
+  "toolkit": [
+    "Use the POS export, recipes, stock counts, and receiving log to build a unit-normalized reconciliation worksheet.",
+    "Use a lead-time and shelf-life model to calculate a replenishment range from observed demand variation.",
+    "Use PDCA for a replenishment trial: plan the order rule, run it, check stockouts and waste, then revise the rule."
+  ],
+  "verification": [
+    "Recalculate sampled ingredients against source records and compare recommendations with the next physical count and stockout or waste records."
   ],
   "deliverables": [
     "Inventory table: ingredient, unit, theoretical use, actual use, waste, difference, and possible cause.",

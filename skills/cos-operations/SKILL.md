@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Define throughput, timeliness, quality, and cost measures with thresholds and responses.
 5. Pilot changes, train participants, compare before and after, and assign maintenance.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Process map, SOP, exception log, queue and cycle-time measures.
+- **Thinking tool:** RACI: assign process handoffs; PDCA: pilot a change and compare measured results before standardizing it.
+- **Independent check:** Pilot the new process and compare throughput, timeliness, errors, and cost before and after.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

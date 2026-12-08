@@ -28,6 +28,8 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 ## 使用案例
 
+可参考[一次实际执行且可复现的 QA 检查](../../docs/verified-skill-qa-example.md)：其中记录了提示词、运行命令、结果和结论的适用范围。
+
 在兼容的 Agent 中，可以用自然语言指定角色；具体调用语法取决于所用 Agent：
 
 ```text
@@ -66,39 +68,57 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 | [为 B2B 客户准备可验证的试点](skills/cosplay/references/usage-scenarios.md#b2b-pilot) | `$cos-sales` | 能力矩阵、POC 范围和客户回复草稿 |
 | [创建咖啡店库存专属角色](skills/cosplay/references/usage-scenarios.md#coffee-inventory) | `$cosplay`，随后使用自定义角色 | 角色定义、库存核对和供应商约束 |
 
+## 思维工具怎么用
+
+思维工具应服务于具体判断或交付物：它帮助提问和组织工作，不能补出缺失事实，也不能单独证明结论正确。
+
+| 方法 | 适用任务 | 检查结果 |
+| --- | --- | --- |
+| STAR（情境、任务、行动、结果） | 在访谈中追问真实经历，或记录客户取得的具体成果。 | 对照访谈记录、工作样本或客户记录核实行动与结果。 |
+| KISS（保持简单） | 简化流程、设计或实现中的多余步骤与复杂度。 | 确认简化后仍覆盖需求、边界情况和用户任务。 |
+| 金字塔原理 | 在备忘录、方案或简报中先给决策，再分组展开论据与证据。 | 核对每项主张的依据，以及读者能否据此行动。 |
+| RACI（执行、决策负责、咨询、知会） | 厘清交接处的任务与决策责任。 | 与相关人员核对职责；表格本身不能授予权限。 |
+| PDCA（计划、执行、检查、改进） | 运行有指标的流程或增长改进循环。 | 与基线比较，决定采用、调整还是停止。 |
+| 五个为什么 | 逐层调查已复现的问题或事故。 | 用日志、观察或复现检验每层因果关系。 |
+| MECE（互不重叠、完整覆盖） | 拆分人群、市场或成本驱动因素。 | 按底层记录检查覆盖范围与重复计数。 |
+| IRAC（争点、规则、适用、结论） | 组织法律问题分析。 | 核实当前规则与事实，再给出附条件结论。 |
+| STRIDE 威胁分类 | 按系统信任边界检查适用的威胁类型。 | 在授权范围内从实际代码和配置确认可能路径。 |
+
 ## 全部角色与用途
 
-| 技能 | 角色名 | 用途 |
-| --- | --- | --- |
-| [`$cosplay`](skills/cosplay/SKILL.md) | 角色工坊 | 通过对话定义职业视角和工作方法，组织角色协作。 |
-| [`$cos-ceo`](skills/cos-ceo/SKILL.md) | 企业经营负责人 | 公司方向、经营优先级、资源配置和经营复盘。 |
-| [`$cos-strategy`](skills/cos-strategy/SKILL.md) | 战略与商业分析师 | 市场机会、竞品、商业模式和战略选项。 |
-| [`$cos-pm`](skills/cos-pm/SKILL.md) | 项目交付经理 | 项目计划、里程碑、依赖、风险和变更管理。 |
-| [`$cos-product`](skills/cos-product/SKILL.md) | 产品经理 | 需求、PRD、MVP 范围、路线图和产品验收。 |
-| [`$cos-researcher`](skills/cos-researcher/SKILL.md) | 用户研究员 | 用户访谈、可用性研究、问卷和研究分析。 |
-| [`$cos-designer`](skills/cos-designer/SKILL.md) | 产品与体验设计师 | 界面、交互流程、设计系统、可用性和设计交付。 |
-| [`$cos-architect`](skills/cos-architect/SKILL.md) | 软件架构师 | 系统边界、架构决策、接口、数据和迁移方案。 |
-| [`$cos-coder`](skills/cos-coder/SKILL.md) | 软件工程师 | 代码实现、缺陷修复、重构和接口集成。 |
-| [`$cos-ai-engineer`](skills/cos-ai-engineer/SKILL.md) | AI 应用工程师 | LLM 集成、RAG、Agent、提示词和模型评测。 |
-| [`$cos-qa`](skills/cos-qa/SKILL.md) | 质量与测试工程师 | 测试策略、回归、缺陷复现和发布质量。 |
-| [`$cos-sre`](skills/cos-sre/SKILL.md) | 可靠性与交付工程师 | 部署、SLO、告警、容量、事故和恢复。 |
-| [`$cos-security`](skills/cos-security/SKILL.md) | 安全工程师 | 威胁建模、代码安全审查、权限和整改。 |
-| [`$cos-data`](skills/cos-data/SKILL.md) | 数据分析师 | 指标、SQL 分析、漏斗、留存、实验和看板。 |
-| [`$cos-brand`](skills/cos-brand/SKILL.md) | 品牌策略师 | 品牌定位、命名、故事、语气和视觉方向。 |
-| [`$cos-marketing`](skills/cos-marketing/SKILL.md) | 市场营销经理 | 市场进入、营销战役、渠道、发布和预算。 |
-| [`$cos-content`](skills/cos-content/SKILL.md) | 内容策划与编辑 | 文章、官网文案、案例、脚本和内容编辑。 |
-| [`$cos-growth`](skills/cos-growth/SKILL.md) | 增长实验负责人 | 漏斗诊断、转化、留存和增长实验。 |
-| [`$cos-sales`](skills/cos-sales/SKILL.md) | 销售与商务经理 | 客户发现、商机、销售方案、异议和谈判。 |
-| [`$cos-presales`](skills/cos-presales/SKILL.md) | 售前解决方案顾问 | 售前技术交流、方案、演示、RFP 和试点。 |
-| [`$cos-customer-success`](skills/cos-customer-success/SKILL.md) | 客户成功经理 | 客户上线、采用、成功计划、复盘和续约风险。 |
-| [`$cos-support`](skills/cos-support/SKILL.md) | 客户支持工程师 | 工单、故障排查、回复、升级和帮助文档。 |
-| [`$cos-operations`](skills/cos-operations/SKILL.md) | 业务运营经理 | 业务 SOP、服务运营、流程改进和运营指标。 |
-| [`$cos-knowledge`](skills/cos-knowledge/SKILL.md) | 知识管理与培训编辑 | 知识库、SOP、培训材料和文档治理。 |
-| [`$cos-finance`](skills/cos-finance/SKILL.md) | 财务规划与分析师 | 预算、现金流、单位经济、预测和差异分析。 |
-| [`$cos-hr`](skills/cos-hr/SKILL.md) | 组织与人才发展伙伴 | 组织设计、岗位职责、绩效和人才发展。 |
-| [`$cos-recruiter`](skills/cos-recruiter/SKILL.md) | 招聘与人才评估专员 | 招聘需求、职位描述、面试和候选人评估。 |
-| [`$cos-legal`](skills/cos-legal/SKILL.md) | 法务与合规分析助手 | 合同审阅、隐私合规梳理、法律研究和修订草稿。 |
-| [`$cos-procurement`](skills/cos-procurement/SKILL.md) | 采购与供应商管理专员 | 询价、供应商比较、选择和履约评估。 |
+下表列的是各角色常用的操作工具或思维方法，不代表当前环境已接入相关工具或数据。角色应从可访问的原始记录着手，保留执行证据，并用外部信号核验结果；缺少工具时交付可执行方案，明确标出未运行步骤。
+
+| 技能 | 角色名 | 用途 | 操作工具或思维方法 |
+| --- | --- | --- | --- |
+| [`$cosplay`](skills/cosplay/SKILL.md) | 角色工坊 | 通过对话定义职业视角和工作方法，组织角色协作。 | 角色访谈、工具作业卡、证据与验收映射、任务交接单 |
+| [`$cos-ceo`](skills/cos-ceo/SKILL.md) | 企业经营负责人 | 公司方向、经营优先级、资源配置和经营复盘。 | 经营驱动模型、现金续航情景、选项与机会成本矩阵；金字塔原理：经营决策先给建议，再展开依据与取舍 |
+| [`$cos-strategy`](skills/cos-strategy/SKILL.md) | 战略与商业分析师 | 市场机会、竞品、商业模式和战略选项。 | 市场规模测算表、竞品证据表、单位经济模型与假设台账；MECE：先划分不重叠的市场选项再测算；用金字塔原理陈述决策 |
+| [`$cos-pm`](skills/cos-pm/SKILL.md) | 项目交付经理 | 项目计划、里程碑、依赖、风险和变更管理。 | 依赖图、里程碑计划、风险与决策台账、验收清单；RACI：在交接争议处厘清执行、决策负责、咨询与知会对象 |
+| [`$cos-product`](skills/cos-product/SKILL.md) | 产品经理 | 需求、PRD、MVP 范围、路线图和产品验收。 | 问题证据台账、机会图、优先级矩阵、PRD 与验收用例；KISS：将 MVP 缩到能检验核心用户问题的最小流程 |
+| [`$cos-researcher`](skills/cos-researcher/SKILL.md) | 用户研究员 | 用户访谈、可用性研究、问卷和研究分析。 | 招募标准、中性访谈提纲、观察记录与证据地图；STAR：追问用户过去的具体事件、任务、行动和实际结果，避免暗示答案 |
+| [`$cos-designer`](skills/cos-designer/SKILL.md) | 产品与体验设计师 | 界面、交互流程、设计系统、可用性和设计交付。 | 任务流程图、线框稿或原型、组件清单与可访问性检查；KISS：删去无助于完成任务的步骤，同时保留必要反馈与可访问性 |
+| [`$cos-architect`](skills/cos-architect/SKILL.md) | 软件架构师 | 系统边界、架构决策、接口、数据和迁移方案。 | 系统上下文与数据流图、架构决策记录、容量和故障模型；KISS：优先选择满足已测约束的最简架构，并记录何时需要增加复杂度 |
+| [`$cos-coder`](skills/cos-coder/SKILL.md) | 软件工程师 | 代码实现、缺陷修复、重构和接口集成。 | 代码搜索、调试器、版本差异、测试运行器与运行日志；KISS：选择覆盖真实故障路径和边界情况的最小可维护改动 |
+| [`$cos-ai-engineer`](skills/cos-ai-engineer/SKILL.md) | AI 应用工程师 | LLM 集成、RAG、Agent、提示词和模型评测。 | 真实任务评测集、检索诊断、调用轨迹与成本延迟测量；KISS：增加 Agent 或检索链路前，先测试简单确定性方案或单模型基线 |
+| [`$cos-qa`](skills/cos-qa/SKILL.md) | 质量与测试工程师 | 测试策略、回归、缺陷复现和发布质量。 | 风险矩阵、测试用例、测试运行器、缺陷复现与结果台账；五个为什么：对已复现故障逐层追因，每一步保留证据并验证所提根因 |
+| [`$cos-sre`](skills/cos-sre/SKILL.md) | 可靠性与交付工程师 | 部署、SLO、告警、容量、事故和恢复。 | SLO 与错误预算模型、日志指标链路、运行手册与发布时序；五个为什么：无责追查事故原因；用 PDCA 在恢复后验证改进动作 |
+| [`$cos-security`](skills/cos-security/SKILL.md) | 安全工程师 | 威胁建模、代码安全审查、权限和整改。 | 威胁模型、数据流图、代码配置审查与最小安全复现；STRIDE：按信任边界检查威胁并追踪可能路径 |
+| [`$cos-data`](skills/cos-data/SKILL.md) | 数据分析师 | 指标、SQL 分析、漏斗、留存、实验和看板。 | SQL 或脚本、指标字典、数据质量检查与统计模型；MECE：比较分群前，确保分群互不重叠并覆盖目标人群 |
+| [`$cos-brand`](skills/cos-brand/SKILL.md) | 品牌策略师 | 品牌定位、命名、故事、语气和视觉方向。 | 定位图、信息层级、命名比较矩阵与品牌主张清单；金字塔原理：在信息层级中先写核心承诺，再放支撑利益与证据 |
+| [`$cos-marketing`](skills/cos-marketing/SKILL.md) | 市场营销经理 | 市场进入、营销战役、渠道、发布和预算。 | 购买旅程图、渠道计划、营销简报、归因与漏斗模型；金字塔原理：营销简报先写受众决策，再写支撑证据 |
+| [`$cos-content`](skills/cos-content/SKILL.md) | 内容策划与编辑 | 文章、官网文案、案例、脚本和内容编辑。 | 资料来源台账、编辑大纲、事实核对表与渠道文稿；金字塔原理：先写读者需要的结论，再组织论点和来源证据 |
+| [`$cos-growth`](skills/cos-growth/SKILL.md) | 增长实验负责人 | 漏斗诊断、转化、留存和增长实验。 | 事件埋点口径、漏斗与分群查询、实验设计及护栏看板；PDCA：设计可证伪实验、执行、检查实测效果，再调整下一轮 |
+| [`$cos-sales`](skills/cos-sales/SKILL.md) | 销售与商务经理 | 客户发现、商机、销售方案、异议和谈判。 | 需求发现提纲、利益相关方地图、价值模型、商机记录与共同行动计划；STAR：把客户成功主张还原为具体情境、任务、行动与核实过的结果 |
+| [`$cos-presales`](skills/cos-presales/SKILL.md) | 售前解决方案顾问 | 售前技术交流、方案、演示、RFP 和试点。 | 需求追踪矩阵、方案架构图、演示脚本与 POC 评分卡；金字塔原理：方案先给客户成果，再将需求映射到证据与差距 |
+| [`$cos-customer-success`](skills/cos-customer-success/SKILL.md) | 客户成功经理 | 客户上线、采用、成功计划、复盘和续约风险。 | 客户成功计划、采用分群、使用记录、承诺台账与健康度信号模型；STAR：记录客户起点、约定任务、实施行动与测得结果 |
+| [`$cos-support`](skills/cos-support/SKILL.md) | 客户支持工程师 | 工单、故障排查、回复、升级和帮助文档。 | 工单时间线、错误日志、复现步骤、知识库与升级材料；五个为什么：恢复后逐层提出原因假设，并用日志和复现证据检验 |
+| [`$cos-operations`](skills/cos-operations/SKILL.md) | 业务运营经理 | 业务 SOP、服务运营、流程改进和运营指标。 | 流程图、SOP、异常台账、排队量与周期指标；RACI：明确流程交接责任；PDCA：试行改动并比较实测结果后再固化 |
+| [`$cos-knowledge`](skills/cos-knowledge/SKILL.md) | 知识管理与培训编辑 | 知识库、SOP、培训材料和文档治理。 | 来源盘点、文档地图、检索词表与任务型条目模板；KISS：把操作步骤写成最短完整路径，再验证用户能否照做 |
+| [`$cos-finance`](skills/cos-finance/SKILL.md) | 财务规划与分析师 | 预算、现金流、单位经济、预测和差异分析。 | 勾稽表、经营驱动模型、现金流预测与敏感性分析；MECE：将价格、数量、结构和时点因素拆开，避免差异重复归因 |
+| [`$cos-hr`](skills/cos-hr/SKILL.md) | 组织与人才发展伙伴 | 组织设计、岗位职责、绩效和人才发展。 | 职责地图、决策权矩阵、岗位评分卡与偏差审查；RACI：明确决策权与交接；STAR：绩效判断前先收集具体行为事例 |
+| [`$cos-recruiter`](skills/cos-recruiter/SKILL.md) | 招聘与人才评估专员 | 招聘需求、职位描述、面试和候选人评估。 | 岗位评分卡、结构化面试提纲、工作样本与统一评分量表；STAR：追问过往情境、任务、行动和结果，再用统一量表评分 |
+| [`$cos-legal`](skills/cos-legal/SKILL.md) | 法务与合规分析助手 | 合同审阅、隐私合规梳理、法律研究和修订草稿。 | 条款矩阵、义务和数据流图、修订稿与权威法源登记；IRAC：列明争点、已核实规则、对事实的适用与附条件结论 |
+| [`$cos-procurement`](skills/cos-procurement/SKILL.md) | 采购与供应商管理专员 | 询价、供应商比较、选择和履约评估。 | 可比报价矩阵、总成本模型、供应商风险台账与验收方案；MECE：分开采购、实施、运营、续约与退出成本后再比较总成本 |
 
 ## 许可证
 

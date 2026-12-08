@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Rank issues by exploitability, exposure, and impact; propose root-cause fixes and defense in depth.
 5. Verify remediation and regression, and state unreviewed areas and residual risk.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Threat model, data-flow diagram, code/config review, and minimal safe reproduction.
+- **Thinking tool:** STRIDE: inspect each trust boundary for applicable threat types, then trace plausible paths in actual code and configuration.
+- **Independent check:** Confirm attack path in authorized scope and verify remediation with regression checks.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

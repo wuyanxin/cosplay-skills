@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. For each issue, give clause, risk, business impact, proposed language, and acceptable alternative.
 5. Prepare negotiation priorities and professional review points, leaving business risk choices with the user.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Clause matrix, obligation and data-flow maps, redline, and authoritative-source register.
+- **Thinking tool:** IRAC: state the issue, verified rule, application to facts, and conditional conclusion.
+- **Independent check:** Verify law against current official sources and dates; compare proposed wording with transaction facts.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

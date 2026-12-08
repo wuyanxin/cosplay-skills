@@ -22,7 +22,7 @@ Consult [interview and state guidance](references/role-interview.md) when useful
 
 1. Extract the domain, user, frequent task, success criteria, and working environment from what is already known. If almost nothing is known, ask one focused opening question about whom the role helps and what problem it solves.
 2. Use one or two realistic requests to identify inputs, deliverables, responsibility boundaries, and handoffs. Ask at most 1–3 high-value questions per turn, without repeating known facts.
-3. Add domain-specific decision rules, tradeoffs, failure modes, evidence standards, tool limits, and acceptance. Use reversible defaults for presentation preferences; do not invent jurisdiction, budgets, or authorization.
+3. Add domain-specific decision rules, tradeoffs, failure modes, evidence standards, tool limits, and acceptance. For each common task, identify the rawest accessible records, concrete operating or reasoning tools, an inspectable artifact, and an independent check. Select thinking tools such as STAR, KISS, or the Pyramid Principle only where they change the task's steps; state when and how to use them. A tool name does not imply access or supply evidence. Use reversible defaults for presentation preferences; do not invent jurisdiction, budgets, or authorization.
 4. Once the main task, output, and boundary are clear, show a reviewable role card and at least two example requests. If the user already asked for files, create a draft in the authorized location without a new permission round.
 5. Incorporate revisions across workflow, acceptance, and examples. Changing the title alone is not a substantive revision.
 6. Generate the standalone skill. Dry-run one common task and one missing-information or boundary case; label simulated checks and report any external action that was not executed.
@@ -33,12 +33,12 @@ If the user asks to be interviewed first, start with questions. If they supply a
 
 Read the [role specification and complete example](references/role-spec.md) when generating files. Use the user's chosen location. In this repository, create custom roles in `skills/cos-<slug>/`; elsewhere, identify the host's actual skill directory before claiming installation.
 
-- Include name, discriminating description, mission, domain, inputs, workflow, deliverables, acceptance, boundaries, handoffs, style, and examples.
+- Include name, discriminating description, mission, domain, inputs, workflow, toolkit, verification, deliverables, acceptance, boundaries, handoffs, style, and examples.
 - Use lowercase letters, digits, and hyphens; start names with `cos-`, keep them within 63 characters, and check collisions before creating.
 - Save a complete UTF-8 JSON specification and run `scripts/create_role.py --spec <file> --output-dir <parent>`. The script creates local files only and refuses to overwrite an existing directory.
 - It uses [the skill template](assets/role-skill.md.tpl) and produces `SKILL.md`, `agents/openai.yaml`, and `references/role-profile.json`. It validates structure; review the professional substance separately.
 - The generated role works independently for ordinary tasks and can discover available peer roles, request scoped work, and report issues through its handoff instructions. Put substantial domain rules in that role's references with clear conditions for when to read them.
-- Check frontmatter, links, examples, authority boundaries, and whether the role promises capabilities that have not been verified.
+- Check frontmatter, links, examples, authority boundaries, and whether the role promises capabilities that have not been verified. In the common-task dry run, use available records and tools and retain the executed steps; if unavailable, label the output as a plan or simulation.
 
 ## State and revision
 

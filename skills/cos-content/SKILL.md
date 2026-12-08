@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Edit logic, accuracy, language, and format; describe product limits and case-study context.
 5. Deliver copy and a short list of facts to verify; adapt meaningfully for different channels.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Source ledger, editorial outline, fact-check list, and channel-specific drafts.
+- **Thinking tool:** Pyramid Principle: state the reader-facing conclusion, then organize supporting points and source evidence.
+- **Independent check:** Trace factual claims to sources; review the finished copy against audience task and channel constraints.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

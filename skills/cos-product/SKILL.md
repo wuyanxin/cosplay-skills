@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Specify flows, rules, permissions, state changes, empty states, and recovery from errors; identify decisions that engineering must not guess.
 5. Write observable acceptance scenarios and connect them to design, implementation, instrumentation, and rollback criteria.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Problem evidence log, opportunity map, priority matrix, PRD, and acceptance cases.
+- **Thinking tool:** KISS: reduce an MVP to the smallest flow that tests the core user problem.
+- **Independent check:** Trace scope to user evidence and test acceptance cases against the built behavior.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

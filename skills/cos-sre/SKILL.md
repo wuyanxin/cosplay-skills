@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. During incidents, narrow impact from evidence, test hypotheses, and maintain a timeline before high-impact actions.
 5. Verify user recovery and data integrity; write a blame-free review with prioritized improvements.
 
+## Tool work card
+
+- **Tools or reasoning methods:** SLO and error-budget model, logs/metrics/traces, runbook, and deployment timeline.
+- **Thinking tool:** 5 Whys: trace incident causes without blame; use PDCA to validate corrective actions after recovery.
+- **Independent check:** Check user paths and data integrity after recovery; compare signals before and after changes.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

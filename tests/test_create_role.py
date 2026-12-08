@@ -13,6 +13,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "skills/cosplay/scripts/create_role.py"
+ZH_SCRIPT = ROOT / "locales/zh-CN/skills/cosplay/scripts/create_role.py"
 module_spec = importlib.util.spec_from_file_location("create_role", SCRIPT)
 generator = importlib.util.module_from_spec(module_spec)
 module_spec.loader.exec_module(generator)
@@ -40,6 +41,19 @@ class CreateRoleTests(unittest.TestCase):
         ui = yaml.safe_load((target / "agents/openai.yaml").read_text(encoding="utf-8"))
         self.assertIn("$" + self.spec["name"], ui["interface"]["default_prompt"])
 
+    def test_chinese_documented_spec_creates_tool_card(self):
+        reference = (ROOT / "locales/zh-CN/skills/cosplay/references/role-spec.md").read_text(encoding="utf-8")
+        spec = json.loads(re.search(r"```json\n(.*?)\n```", reference, re.S)[1])
+        spec_path = self.directory / "zh-spec.json"
+        spec_path.write_text(json.dumps(spec, ensure_ascii=False), encoding="utf-8")
+        result = subprocess.run([sys.executable, str(ZH_SCRIPT), "--spec", str(spec_path), "--output-dir", str(self.directory / "zh")], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        body = (self.directory / "zh" / spec["name"] / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("## 工具作业卡", body)
+        for field in ("toolkit", "verification"):
+            for item in spec[field]:
+                self.assertIn(item, body)
+
     def test_existing_skill_is_preserved(self):
         target = generator.create_role(self.spec, self.directory)
         original = (target / "SKILL.md").read_bytes()
@@ -66,7 +80,7 @@ class CreateRoleTests(unittest.TestCase):
         self.assertFalse((self.directory / "output").exists())
 
     def test_invalid_spec_leaves_no_output(self):
-        variants = [[], {}, dict(self.spec, workflow=[]), dict(self.spec, inputs=[1]), dict(self.spec, surprise="bad"), dict(self.spec, title="two\nlines"), dict(self.spec, mission=" ")]
+        variants = [[], {}, dict(self.spec, workflow=[]), dict(self.spec, toolkit=[]), dict(self.spec, verification=[]), dict(self.spec, inputs=[1]), dict(self.spec, surprise="bad"), dict(self.spec, title="two\nlines"), dict(self.spec, mission=" ")]
         for spec in variants:
             with self.subTest(spec=repr(spec)[:50]):
                 with self.assertRaises(ValueError):

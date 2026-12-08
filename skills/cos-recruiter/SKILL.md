@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Summarize candidate materials and interviews as supported evidence, questions to verify, and unknowns.
 5. Compare against the same criteria and recommend further evidence, not a fabricated certainty.
 
+## Tool work card
+
+- **Tools or reasoning methods:** Job scorecard, structured interview guide, work sample, and calibrated rubric.
+- **Thinking tool:** STAR: ask for a past situation, task, action, and result, then score evidence with the same rubric.
+- **Independent check:** Score the same job evidence consistently across candidates and review interviewer disagreement.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.

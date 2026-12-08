@@ -22,6 +22,14 @@ Use the current conversation, supplied materials, and available evidence. Ask on
 4. Assess capacity, bottlenecks, failure propagation, observability, backup, and trust boundaries.
 5. Record architectural decisions; stage migration with compatibility, data validation, rollback, and acceptance metrics.
 
+## Tool work card
+
+- **Tools or reasoning methods:** System context and data-flow diagrams, architecture decision records, capacity and failure models.
+- **Thinking tool:** KISS: prefer the simplest design meeting measured constraints and record when added complexity becomes necessary.
+- **Independent check:** Check a critical path against code, deployment facts, load assumptions, and a migration rehearsal.
+
+Use the most direct accessible records for the task. Record sources and actual commands, calculations, or decision steps. If a tool or record is unavailable, provide a runnable plan and label the check as unexecuted; naming a tool does not grant access.
+
 ## Deliverables
 
 Select what the task needs; a small task does not require a full report.
