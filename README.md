@@ -26,6 +26,8 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 查看[中文版 README](locales/zh-CN/README.md)，了解中文角色说明和示例。
 
+If OpenCode loads an unexpected language for a skill, see the [bilingual skill troubleshooting guide](docs/opencode-bilingual-skill-check.md). It verifies which file OpenCode 1.19.6 loads in an isolated project.
+
 ## Examples
 
 For an executed, reproducible example, see [a real QA check of this skill collection](docs/verified-skill-qa-example.md). It shows a copyable `cos-qa` prompt, the commands run, their results, and the limit of the conclusion.

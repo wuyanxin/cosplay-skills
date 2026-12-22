@@ -26,6 +26,8 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 中文版与英文版使用相同的技能名称；安装中文版会替换目标 Agent 中对应的英文技能。
 
+如果 OpenCode 加载了意料之外的语言版本，可参考[中英文技能加载排查指南](../../docs/opencode-bilingual-skill-check.md)。指南在隔离项目中验证了 OpenCode 1.19.6 实际读取的技能文件。
+
 ## 使用案例
 
 可参考[一次实际执行且可复现的 QA 检查](../../docs/verified-skill-qa-example.md)：其中记录了提示词、运行命令、结果和结论的适用范围。
