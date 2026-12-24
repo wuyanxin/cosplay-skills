@@ -30,6 +30,8 @@ If OpenCode loads an unexpected language for a skill, see the [bilingual skill t
 
 ## Examples
 
+[Build a CLI documentation reviewer](docs/cli-docs-review.md) from a reusable JSON specification. The example checks the English and Chinese role creation commands against the scripts and their help output.
+
 For an executed, reproducible example, see [a real QA check of this skill collection](docs/verified-skill-qa-example.md). It shows a copyable `cos-qa` prompt, the commands run, their results, and the limit of the conclusion.
 
 In a compatible agent, ask it to use a role skill by name. Exact invocation syntax depends on the agent:

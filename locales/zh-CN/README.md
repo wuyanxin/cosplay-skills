@@ -30,6 +30,8 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 ## 使用案例
 
+[生成命令行文档审校角色](../../docs/cli-docs-review.md#用中文试一次)，用现成的 JSON 规格创建 `cos-cli-docs`，再对照脚本和帮助输出检查中英文指南里的命令。
+
 可参考[一次实际执行且可复现的 QA 检查](../../docs/verified-skill-qa-example.md)：其中记录了提示词、运行命令、结果和结论的适用范围。
 
 在兼容的 Agent 中，可以用自然语言指定角色；具体调用语法取决于所用 Agent：
