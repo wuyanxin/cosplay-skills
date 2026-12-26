@@ -30,6 +30,33 @@ If OpenCode loads an unexpected language for a skill, see the [bilingual skill t
 
 ## Examples
 
+### Should we roll back the signup page?
+
+Try this with a compatible agent that has [cos-data](skills/cos-data/SKILL.md) and [cos-growth](skills/cos-growth/SKILL.md). Copy the whole prompt. The counts are synthetic.
+
+```text
+We redesigned signup between two weeks. Should we roll it back?
+Each new visitor counts once, by device at first visit. Each had
+24 hours to sign up. These are signups / visitors, with no A/B test.
+
+             Before    After
+Desktop      64/80     17/20
+Mobile        4/20     20/80
+
+Use cos-data to compare overall and device signup rates. Recalculate
+the second week using the first week's device mix. Pass the numbers
+to cos-growth for a recommendation, a test and one guardrail.
+```
+
+<details>
+<summary>Check the math and the decision</summary>
+
+**Overall signup fell from 68% to 37%.** Desktop rose from 80% to 85% and mobile from 20% to 25%. Mobile visitors made up 80% of week two, up from 20%. At the original mix, week two would yield `0.8 × 85% + 0.2 × 25% = 73%`.
+
+The shift toward mobile explains the reversal. The comparison cannot isolate the redesign's effect. Before rolling back on these numbers alone, randomly assign new visitors within each device group to the old or new page. Keep each visitor on one version. Compare 24-hour signup rates and watch the share of visitors seeing a form error.
+
+</details>
+
 [Build a CLI documentation reviewer](docs/cli-docs-review.md) from a reusable JSON specification. The example checks the English and Chinese role creation commands against the scripts and their help output.
 
 For an executed, reproducible example, see [a real QA check of this skill collection](docs/verified-skill-qa-example.md). It shows a copyable `cos-qa` prompt, the commands run, their results, and the limit of the conclusion.
