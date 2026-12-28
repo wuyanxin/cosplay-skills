@@ -30,6 +30,31 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 ## 使用案例
 
+### 在 Claude Code 中，两个角色占多少上下文？
+
+处理客服升级工单时，可以先让 `cos-support` 整理脱敏工单，再让 `cos-sre` 列出核实故障所需的服务指标。如果只用这两个角色，加载其余技能会多占多少上下文？
+
+Claude Code 2.1.332 估算，**两个角色常驻约 100 个 token，全部 29 个技能常驻约 1,560 个 token**。两组都使用 [83f2bfa 版本的英文技能](https://github.com/wuyanxin/cosplay-skills/tree/83f2bfa/skills)，临时插件名称相同。
+
+<details>
+<summary>无需全局安装即可复现对比</summary>
+
+在已安装 Claude Code 的环境中，从仓库根目录用 POSIX shell 执行以下命令。技能会复制到临时目录。
+
+```sh
+demo=$(mktemp -d)
+mkdir -p "$demo/pair/demo/skills" "$demo/all/demo"
+cp -R skills/cos-support skills/cos-sre "$demo/pair/demo/skills/"
+cp -R skills "$demo/all/demo/"
+for pack in pair all; do
+  CLAUDE_CONFIG_DIR="$demo/config" claude --bare --plugin-dir "$demo/$pack/demo" plugin details demo
+done
+```
+
+先确认两组分别显示 `Skills (2)` 和 `Skills (29)`，再比较两行 `Always-on`。精简组不含角色工坊和其他角色。估算值不含调用技能时的额外开销。本次没有运行模型会话，无法据此推算实际用量或账单。
+
+</details>
+
 ### 注册页改版后，该回滚吗？
 
 在已加载 [cos-data](skills/cos-data/SKILL.md) 和 [cos-growth](skills/cos-growth/SKILL.md) 的兼容宿主中，复制下方整段提示词试一试。数据为模拟数据。

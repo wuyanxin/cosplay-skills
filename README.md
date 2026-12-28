@@ -30,6 +30,31 @@ If OpenCode loads an unexpected language for a skill, see the [bilingual skill t
 
 ## Examples
 
+### How much context do two roles use in Claude Code?
+
+For a support escalation, start with `cos-support` to summarize a redacted ticket and `cos-sre` to identify the service metrics needed to check it. If you only need those roles, how much context does the rest of the collection add?
+
+Claude Code 2.1.332 estimated **~100 always-on tokens for the pair** and **~1,560 for all 29 skills**. Both checks used the English skills at [83f2bfa](https://github.com/wuyanxin/cosplay-skills/tree/83f2bfa/skills) and the same temporary plugin name.
+
+<details>
+<summary>Compare the two sets without a global install</summary>
+
+Run from the repository root in a POSIX shell with Claude Code available. This copies the skills into temporary directories.
+
+```sh
+demo=$(mktemp -d)
+mkdir -p "$demo/pair/demo/skills" "$demo/all/demo"
+cp -R skills/cos-support skills/cos-sre "$demo/pair/demo/skills/"
+cp -R skills "$demo/all/demo/"
+for pack in pair all; do
+  CLAUDE_CONFIG_DIR="$demo/config" claude --bare --plugin-dir "$demo/$pack/demo" plugin details demo
+done
+```
+
+Check `Skills (2)` and `Skills (29)`, then compare the two `Always-on` lines. The smaller set omits the other roles, including the role studio. The estimates exclude the additional cost of invoking a skill. No model session ran. Actual usage and billing can vary.
+
+</details>
+
 ### Should we roll back the signup page?
 
 Try this with a compatible agent that has [cos-data](skills/cos-data/SKILL.md) and [cos-growth](skills/cos-growth/SKILL.md). Copy the whole prompt. The counts are synthetic.
