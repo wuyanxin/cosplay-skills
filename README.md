@@ -30,6 +30,8 @@ If OpenCode loads an unexpected language for a skill, see the [bilingual skill t
 
 ## Examples
 
+[Which reports still need attention after retries?](docs/batch-handoff/README.md) Try a shift handoff with `cos-data` and `cos-operations`. The example includes a CSV, a plain-language prompt, a goose recipe and a local Python check.
+
 ### How much context do two roles use in Claude Code?
 
 For a support escalation, start with `cos-support` to summarize a redacted ticket and `cos-sre` to identify the service metrics needed to check it. If you only need those roles, how much context does the rest of the collection add?

@@ -30,6 +30,8 @@ npx skills add https://github.com/wuyanxin/cosplay-skills/tree/main/locales/zh-C
 
 ## 使用案例
 
+[日志里有 5 行失败，哪些报表还需要跟进？](../../docs/batch-handoff/README.md) 用 `cos-data` 按任务还原最新结果，再让 `cos-operations` 列出交班时要核实的事项。英文示例附合成 CSV、通用提示词、goose 配方和 Python 复算脚本。
+
 ### 在 Claude Code 中，两个角色占多少上下文？
 
 处理客服升级工单时，可以先让 `cos-support` 整理脱敏工单，再让 `cos-sre` 列出核实故障所需的服务指标。如果只用这两个角色，加载其余技能会多占多少上下文？

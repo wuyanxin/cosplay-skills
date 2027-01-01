@@ -1,0 +1,9 @@
+job,attempt,result
+A17,2,ok
+B02,1,failed
+A17,1,failed
+C88,1,ok
+B02,1,failed
+C88,1,failed
+D04,9,failed
+D04,10,ok
